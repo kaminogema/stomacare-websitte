@@ -3246,7 +3246,7 @@
         if (q) demoAskAI(q);
       };
 
-      window.demoAskAI = function(customQuery) {
+      window.demoAskAI = async function(customQuery) {
         const inp = document.getElementById('demoFoodInput');
         const q = (customQuery || (inp ? inp.value.trim() : '')) || 'Can I eat mushrooms?';
         if (inp) inp.value = q;
@@ -3255,14 +3255,7 @@
         const lang = detectPromptLanguage(q);
         const langPack = MULTILINGUAL_FOOD_AI[lang] || MULTILINGUAL_FOOD_AI['en'];
 
-        // 2. Detect category
-        const category = detectFoodCategory(q);
-        let match = langPack.items[category] || langPack.items['fallback'];
-
-        // If fallback, use query as title
-        let displayTitle = match.query || q;
-
-        // 3. Update Live Food AI Card UI
+        // 2. Update Live Food AI Card UI
         const card = document.getElementById('foodAiLiveCard');
         const titleEl = document.getElementById('foodAiResultQuery');
         const badgeEl = document.getElementById('foodAiResultBadge');
@@ -3287,25 +3280,114 @@
           sectionBtnEl.textContent = langPack.labels.checkBtn;
         }
 
-        if (titleEl) titleEl.textContent = displayTitle;
-        if (badgeEl) {
-          badgeEl.textContent = match.badge;
-          badgeEl.className = 'food-ai-badge ' + (match.badgeClass || 'badge-high-risk');
-        }
-        if (descEl) descEl.innerHTML = match.desc;
-        if (rulesEl) rulesEl.innerHTML = match.rules;
+        if (titleEl) titleEl.textContent = q;
 
-        // 4. Smooth scroll to nutrition section
+        // Show live loading state
+        if (badgeEl) {
+          badgeEl.textContent = '✨ Gemini AI Analyzing...';
+          badgeEl.className = 'food-ai-badge';
+          badgeEl.style.background = 'linear-gradient(135deg, #3b82f6, #8b5cf6)';
+          badgeEl.style.color = '#ffffff';
+        }
+        if (descEl) {
+          descEl.innerHTML = '<span style="opacity:0.8;">Analyzing food components, recovery stage tolerance, and blockage risks...</span>';
+        }
+
+        // Smooth scroll to nutrition section
         const target = document.getElementById('nutrition');
         if (target) {
           target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
-
-        // 5. Highlight Pulse animation
         if (card) {
           card.classList.remove('highlight-pulse');
           void card.offsetWidth;
           card.classList.add('highlight-pulse');
+        }
+
+        // 3. Attempt Live Cloudflare Worker Gemini AI Query with timeout
+        let liveResult = null;
+        try {
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), 7000);
+          const res = await fetch('https://stomacare-ai.kseniiakopetska.workers.dev/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              query: q,
+              lang: lang,
+              ostomyType: 'colostomy',
+              stageInfo: { stageNum: 1, currentWeek: 3, daysAgo: 21 }
+            }),
+            signal: controller.signal
+          });
+          clearTimeout(timer);
+          if (res.ok) {
+            const data = await res.json();
+            if (data && !data.error && (data.canEatSummary || data.summary)) {
+              liveResult = data;
+            }
+          }
+        } catch (e) {
+          // Fallback to static category matching on timeout or network error
+        }
+
+        // 4. Render Live or Fallback Data
+        if (liveResult) {
+          if (titleEl) titleEl.textContent = liveResult.title || q;
+          
+          let badgeText = '✅ Safe to Eat';
+          let badgeClass = 'badge-safe';
+          if (liveResult.verdict === 'avoid') {
+            badgeText = '⛔ High Risk / Avoid';
+            badgeClass = 'badge-high-risk';
+          } else if (liveResult.verdict === 'caution') {
+            badgeText = '⚠️ Eat with Caution';
+            badgeClass = 'badge-caution';
+          }
+
+          if (badgeEl) {
+            badgeEl.removeAttribute('style');
+            badgeEl.textContent = badgeText;
+            badgeEl.className = 'food-ai-badge ' + badgeClass;
+          }
+
+          // Meal components breakdown if composite dish
+          let breakdownHtml = '';
+          if (liveResult.mealBreakdown && (
+            (Array.isArray(liveResult.mealBreakdown.safeIngredients) && liveResult.mealBreakdown.safeIngredients.length > 0) ||
+            (Array.isArray(liveResult.mealBreakdown.riskyIngredients) && liveResult.mealBreakdown.riskyIngredients.length > 0)
+          )) {
+            const safeTags = (liveResult.mealBreakdown.safeIngredients || []).map(i => `<span style="background:rgba(16,185,129,0.15); color:#34d399; font-size:0.75rem; padding:3px 8px; border-radius:6px; margin:2px; display:inline-block;">🟢 ${i}</span>`).join('');
+            const riskyTags = (liveResult.mealBreakdown.riskyIngredients || []).map(i => `<span style="background:rgba(239,68,68,0.15); color:#f87171; font-size:0.75rem; padding:3px 8px; border-radius:6px; margin:2px; display:inline-block;">⛔ ${i}</span>`).join('');
+            breakdownHtml = `<div style="margin:10px 0; padding:10px; background:rgba(255,255,255,0.04); border-radius:8px; border:1px solid rgba(255,255,255,0.08); font-size:0.8rem;"><strong>🍽️ Ingredients Analysis:</strong><br>${safeTags} ${riskyTags}</div>`;
+          }
+
+          let whyHtml = liveResult.whyReason ? `<div style="margin-top:8px; color:var(--text-dim); font-size:0.88rem;"><strong>💡 Clinical Reason:</strong> ${liveResult.whyReason}</div>` : '';
+
+          if (descEl) {
+            descEl.innerHTML = `<strong>${liveResult.canEatSummary || liveResult.summary}</strong>${whyHtml}${breakdownHtml}`;
+          }
+
+          if (rulesEl) {
+            let rulesContent = '';
+            if (liveResult.effects) rulesContent += `• <strong>Bowel/Stoma Effect:</strong> ${liveResult.effects}<br>`;
+            if (liveResult.howToEat) rulesContent += `• <strong>Safe Preparation:</strong> ${liveResult.howToEat}`;
+            rulesEl.innerHTML = rulesContent || liveResult.howToEat || '';
+          }
+        } else {
+          // Fallback to offline rule dictionary
+          const category = detectFoodCategory(q);
+          const match = langPack.items[category] || langPack.items['fallback'];
+          const displayTitle = match.query || q;
+
+          if (titleEl) titleEl.textContent = displayTitle;
+          if (badgeEl) {
+            badgeEl.removeAttribute('style');
+            badgeEl.textContent = match.badge;
+            badgeEl.className = 'food-ai-badge ' + (match.badgeClass || 'badge-high-risk');
+          }
+          if (descEl) descEl.innerHTML = match.desc;
+          if (rulesEl) rulesEl.innerHTML = match.rules;
         }
       };
 
