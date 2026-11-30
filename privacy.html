@@ -459,17 +459,26 @@
     }
     .footer-links-list {
       display: flex;
-      gap: 24px;
+      gap: 20px 24px;
       list-style: none;
+      padding: 0;
+      margin: 0;
+      flex-wrap: wrap;
+      align-items: center;
     }
     .footer-links-list a {
       color: var(--text-muted);
       text-decoration: none;
       font-size: 0.88rem;
+      transition: color 0.2s;
+    }
+    .footer-links-list a:hover {
+      color: var(--accent-lavender);
     }
     .footer-disclaimer-text {
       color: var(--text-dim);
       font-size: 0.8rem;
+      line-height: 1.6;
       border-top: 1px solid rgba(255, 255, 255, 0.05);
       padding-top: 16px;
     }
@@ -502,6 +511,50 @@
       .btn-lang-pill { padding: 6px 10px; font-size: 0.8rem; }
       .content-panel { padding: 24px 16px; margin: 16px 0 40px 0; }
       h1 { font-size: 1.85rem; }
+
+      /* Mobile Footer */
+      .site-footer {
+        padding: 32px 0 24px 0;
+      }
+      .site-footer .container {
+        padding: 0 16px;
+      }
+      .footer-top-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 20px;
+      }
+      .footer-links-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+      }
+      .footer-links-list li {
+        margin: 0;
+      }
+      .footer-links-list li a {
+        white-space: nowrap;
+        font-size: 0.86rem;
+        display: inline-block;
+      }
+      .footer-links-list li.footer-contact-item {
+        width: 100%;
+        margin-top: 4px;
+      }
+      .footer-links-list li.footer-contact-item a {
+        white-space: normal;
+        word-break: break-all;
+        color: var(--accent-lavender);
+      }
+      .footer-disclaimer-text {
+        font-size: 0.76rem;
+        line-height: 1.55;
+        padding-top: 14px;
+      }
     }
   </style>
 </head>
@@ -643,7 +696,7 @@
     <div class="container">
       <div class="footer-top-row">
         <div class="brand">
-          <img src="/assets/icon.png" alt="StomaCare" class="brand-logo-img" style="width: 28px; height: 28px;">
+          <img src="/assets/icon.webp" alt="StomaCare" class="brand-logo-img" style="width: 28px; height: 28px;" onerror="this.src='/assets/icon.png'">
           <span class="brand-text" style="font-size: 1.1rem;">StomaCare<span style="font-size: 0.6em; vertical-align: super; margin-left: 2px; color: var(--accent-lavender); font-weight: 700;">™</span></span>
         </div>
 
@@ -651,7 +704,7 @@
           <li><a href="/#features" data-i18n="navFeatures">Features</a></li>
           <li><a href="/#medical-pass" data-i18n="navPass">Medical Pass</a></li>
           <li><a href="/privacy" data-i18n="navPrivacy">Privacy Policy</a></li>
-          <li><a href="mailto:support@stomacare.app">Contact: support@stomacare.app</a></li>
+          <li class="footer-contact-item"><a href="mailto:support@stomacare.app" data-i18n="footerContact">Contact: support@stomacare.app</a></li>
         </ul>
       </div>
 
