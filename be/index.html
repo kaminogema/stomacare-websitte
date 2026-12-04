@@ -2729,7 +2729,7 @@
           <form id="waitlistForm" class="waitlist-form" onsubmit="submitWaitlistForm(event)" novalidate>
             <input type="text" id="waitlistHp" class="waitlist-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
             <input type="email" id="waitlistEmail" class="waitlist-input" required autocomplete="email" placeholder="Ваш e-mail для тэсту і рэлізу" aria-label="Email address" data-i18n-placeholder="waitlistPlaceholder">
-            <button type="submit" id="waitlistSubmitBtn" class="btn-prefooter-dark waitlist-submit" data-i18n="waitlistBtn">Паведаміць / Далучыцца</button>
+            <button type="submit" id="waitlistSubmitBtn" class="btn-prefooter-dark waitlist-submit plausible-event-name=waitlist-signup" data-i18n="waitlistBtn">Паведаміць / Далучыцца</button>
           </form>
           <div id="waitlistStatus" class="waitlist-status" role="status" aria-live="polite"></div>
           <p class="waitlist-privacy-note" style="margin-bottom:0;" data-i18n="waitlistPrivacyNote">Выкарыстоўваецца толькі для запрашэння на закрытае тэставанне Google Play і паведамлення пра выхад. Без спаму.</p>
@@ -3008,7 +3008,6 @@
               ? (dict.waitlistAlready || "You're already on the list! We'll notify you as soon as StomaCare launches.")
               : (dict.waitlistSuccess || "You're on the list! We'll send you closed testing & Google Play launch updates.");
             emailInput.value = '';
-            if (window.plausible) window.plausible('waitlist-signup');
           } else {
             throw new Error(data.error || 'Waitlist endpoint unavailable');
           }
