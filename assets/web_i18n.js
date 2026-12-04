@@ -254,7 +254,7 @@ window.WEB_I18N = {
       "medNoticeTitle": "Built to Ease Post-Surgery Anxiety — Not a Replacement for Medical Support",
       "medNoticeText": "StomaCare was created as a reassuring daily companion to help support patients experiencing anxiety after ostomy surgery. It does not replace professional medical support, diagnosis, or care from your doctor or stoma care nurse. Always consult your healthcare team regarding medical decisions or urgent symptoms.",
       "closedTestingPill": "🧪 Closed Testing Phase • Stay Tuned",
-      "wnTestingNote": "🧪 Closed testing on Google Play — join via support@stomacare.app",
+      "wnTestingNote": "🧪 Closed testing on Google Play — join the waitlist",
       "closedTestingJoinText": "If you want to take part in closed testing, please email us regarding it at our support email: <a href=\"mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing\" style=\"color:var(--accent-indigo); text-decoration:underline;\">support@stomacare.app</a>.",
       "closedTestingEmailBtn": "✉️ Join Closed Testing via Email",
       "metaDescription": "StomaCare is a 100% private daily companion app for colostomy, ileostomy, and urostomy patients. Wafer sizing ruler, food blockage AI, and 10-language emergency restroom pass.",
@@ -295,7 +295,8 @@ window.WEB_I18N = {
       "aboutRef4Desc": "Public restroom access legislation and medical urgency card wording supporting immediate toilet access for individuals with ostomies and bowel or bladder conditions.",
       "aboutRefVisit": "Visit official resource ↗",
       "aboutSec4Title": "4. Continuous Review & Community Feedback",
-      "aboutSec4Body": "StomaCare is currently in the closed testing phase on Google Play Store. We continuously review our educational content against public guidelines and welcome feedback from ostomates, caregivers, and stoma care nurses. If you notice anything we can improve or would like to join closed testing, please email us at <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>."
+      "aboutSec4Body": "StomaCare is currently in the closed testing phase on Google Play Store. We continuously review our educational content against public guidelines and welcome feedback from ostomates, caregivers, and stoma care nurses. If you notice anything we can improve or would like to join closed testing, please email us at <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>.",
+      "navAboutShort": "About"
     },
     "pl": {
       "metaTitle": "StomaCare — Żyj Pewnie ze Stomią | Medyczny Asystent Płytki i Diety",
@@ -489,7 +490,7 @@ window.WEB_I18N = {
       "medNoticeTitle": "Stworzona, by łagodzić lęk po operacji — nie zastępuje wsparcia medycznego",
       "medNoticeText": "StomaCare powstała jako codzienne wsparcie dla pacjentów zmagających się z lękiem i niepewnością po operacji wyłonienia stomii. Aplikacja nie zastępuje profesjonalnego wsparcia medycznego, diagnozy ani opieki lekarza czy pielęgniarki stomijnej. W sprawach medycznych i w przypadku niepokojących objawów zawsze konsultuj się z zespołem medycznym.",
       "closedTestingPill": "🧪 Faza zamkniętych testów • Bądź na bieżąco",
-      "wnTestingNote": "🧪 Zamknięte testy w Google Play — dołącz: support@stomacare.app",
+      "wnTestingNote": "🧪 Zamknięte testy w Google Play — zapisz się na listę",
       "closedTestingJoinText": "Jeśli chcesz wziąć udział w zamkniętych testach, napisz do nas w tej sprawie na nasz adres wsparcia: <a href=\"mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing\" style=\"color:var(--accent-indigo); text-decoration:underline;\">support@stomacare.app</a>.",
       "closedTestingEmailBtn": "✉️ Dołącz do zamkniętych testów (e-mail)",
       "metaDescription": "StomaCare to w 100% prywatna aplikacja dla osób z kolostomią, ileostomią i urostomią. Linijka do płytek stomijnych, asystent diety AI i karta dostępu do toalety w 10 językach.",
@@ -530,7 +531,8 @@ window.WEB_I18N = {
       "aboutRef4Desc": "Przepisy dotyczące dostępu do toalet i wzory kart medycznych wspierających pilny dostęp do toalety dla osób ze stomią.",
       "aboutRefVisit": "Otwórz oficjalne źródło ↗",
       "aboutSec4Title": "4. Stały przegląd i opinie społeczności",
-      "aboutSec4Body": "StomaCare znajduje się obecnie w fazie zamkniętych testów w Google Play Store. Stale weryfikujemy treści edukacyjne względem publicznych wytycznych i chętnie przyjmujemy uwagi od stomików, opiekunów oraz pielęgniarek stomijnych. Jeśli chcesz coś ulepszyć lub dołączyć do testów, napisz na <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>."
+      "aboutSec4Body": "StomaCare znajduje się obecnie w fazie zamkniętych testów w Google Play Store. Stale weryfikujemy treści edukacyjne względem publicznych wytycznych i chętnie przyjmujemy uwagi od stomików, opiekunów oraz pielęgniarek stomijnych. Jeśli chcesz coś ulepszyć lub dołączyć do testów, napisz na <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>.",
+      "navAboutShort": "O nas"
     },
     "de": {
       "metaTitle": "StomaCare — Sicher leben mit Stoma | Medizinischer Beutel- & Ernährungsbegleiter",
@@ -724,7 +726,7 @@ window.WEB_I18N = {
       "medNoticeTitle": "Zur Unterstützung bei Ängsten nach der OP — kein Ersatz für medizinische Betreuung",
       "medNoticeText": "StomaCare wurde als beruhigender Alltagsbegleiter entwickelt, um Ängste und Unsicherheiten von Patientinnen und Patienten nach einer Stoma-Operation zu lindern. Die App ersetzt keine professionelle medizinische Unterstützung, Diagnose oder Behandlung durch Ärztinnen, Ärzte oder Stomatherapeutinnen und -therapeuten. Wenden Sie sich bei medizinischen Fragen oder akuten Beschwerden immer an Ihr medizinisches Fachpersonal.",
       "closedTestingPill": "🧪 Geschlossene Testphase • Bleiben Sie dran",
-      "wnTestingNote": "🧪 Geschlossener Test — Teilnahme über support@stomacare.app",
+      "wnTestingNote": "🧪 Geschlossener Test — auf die Warteliste setzen",
       "closedTestingJoinText": "Wenn Sie am geschlossenen Test teilnehmen möchten, schreiben Sie uns dazu bitte an unsere Support-E-Mail: <a href=\"mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing\" style=\"color:var(--accent-indigo); text-decoration:underline;\">support@stomacare.app</a>.",
       "closedTestingEmailBtn": "✉️ Per E-Mail für den Test anmelden",
       "metaDescription": "StomaCare ist eine 100% private Alltags-App für Kolostomie-, Ileostomie- und Urostomie-Patienten. Stoma-Schablone, KI-Ernährungshilfe und WC-Notfallpass in 10 Sprachen.",
@@ -765,7 +767,8 @@ window.WEB_I18N = {
       "aboutRef4Desc": "Regelungen zum Toilettenzugang und anerkannte Formulierungen medizinischer Dringlichkeitskarten für Menschen mit Stoma.",
       "aboutRefVisit": "Offizielle Quelle öffnen ↗",
       "aboutSec4Title": "4. Laufende Überprüfung & Community-Feedback",
-      "aboutSec4Body": "StomaCare befindet sich derzeit in der geschlossenen Testphase im Google Play Store. Wir überprüfen unsere Bildungsinhalte regelmäßig anhand öffentlicher Leitlinien und freuen uns über Rückmeldungen von Betroffenen und Stomatherapeutinnen und -therapeuten unter <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>."
+      "aboutSec4Body": "StomaCare befindet sich derzeit in der geschlossenen Testphase im Google Play Store. Wir überprüfen unsere Bildungsinhalte regelmäßig anhand öffentlicher Leitlinien und freuen uns über Rückmeldungen von Betroffenen und Stomatherapeutinnen und -therapeuten unter <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>.",
+      "navAboutShort": "Über uns"
     },
     "fr": {
       "metaTitle": "StomaCare — Vivre en confiance avec une stomie | Guide Médical & Nutritionnel",
@@ -959,7 +962,7 @@ window.WEB_I18N = {
       "medNoticeTitle": "Conçue pour apaiser l'anxiété post-opératoire — ne remplace pas un suivi médical",
       "medNoticeText": "StomaCare a été créée comme un compagnon quotidien rassurant pour accompagner les patients face à l'anxiété après une opération de stomie. Elle ne remplace pas un soutien médical professionnel, un diagnostic ni les soins de votre médecin ou de votre stomathérapeute. Consultez toujours votre équipe soignante pour toute décision médicale ou symptôme urgent.",
       "closedTestingPill": "🧪 Phase de test fermé • Restez à l'écoute",
-      "wnTestingNote": "🧪 Test fermé sur Google Play — contact : support@stomacare.app",
+      "wnTestingNote": "🧪 Test fermé sur Google Play — rejoindre la liste",
       "closedTestingJoinText": "Si vous souhaitez participer au test fermé, écrivez-nous à ce sujet à notre adresse d'assistance : <a href=\"mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing\" style=\"color:var(--accent-indigo); text-decoration:underline;\">support@stomacare.app</a>.",
       "closedTestingEmailBtn": "✉️ Participer au test fermé par e-mail",
       "metaDescription": "StomaCare est une application 100% privée pour les patients porteurs d'une colostomie, iléostomie ou urostomie. Règle de découpe, IA alimentaire et carte WC d'urgence en 10 langues.",
@@ -1000,7 +1003,8 @@ window.WEB_I18N = {
       "aboutRef4Desc": "Cadre d'accès aux toilettes et formulation des cartes d'urgence médicale pour les personnes stomisées.",
       "aboutRefVisit": "Consulter la source officielle ↗",
       "aboutSec4Title": "4. Amélioration continue & retours",
-      "aboutSec4Body": "StomaCare est actuellement en phase de test fermé sur Google Play Store. Nous révisons régulièrement nos contenus éducatifs et accueillons volontiers les retours des patients, aidants et stomathérapeutes à l'adresse <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>."
+      "aboutSec4Body": "StomaCare est actuellement en phase de test fermé sur Google Play Store. Nous révisons régulièrement nos contenus éducatifs et accueillons volontiers les retours des patients, aidants et stomathérapeutes à l'adresse <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>.",
+      "navAboutShort": "À propos"
     },
     "es": {
       "metaTitle": "StomaCare — Vivir con confianza con una ostomía | Asistente Médico de Disco y Dieta",
@@ -1194,7 +1198,7 @@ window.WEB_I18N = {
       "medNoticeTitle": "Creada para aliviar la ansiedad postoperatoria — no sustituye el apoyo médico",
       "medNoticeText": "StomaCare fue creada como un compañero diario de apoyo para ayudar a reducir la ansiedad y la incertidumbre de los pacientes tras una cirugía de ostomía. No reemplaza el apoyo médico profesional, el diagnóstico ni la atención de su médico o enfermera estomaterapeuta. Consulte siempre a su equipo de salud ante dudas médicas o síntomas urgentes.",
       "closedTestingPill": "🧪 Fase de pruebas cerradas • Mantente atento",
-      "wnTestingNote": "🧪 Pruebas cerradas en Google Play — únete: support@stomacare.app",
+      "wnTestingNote": "🧪 Pruebas cerradas en Google Play — únete a la lista",
       "closedTestingJoinText": "Si deseas participar en las pruebas cerradas, escríbenos al respecto a nuestro correo de soporte: <a href=\"mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing\" style=\"color:var(--accent-indigo); text-decoration:underline;\">support@stomacare.app</a>.",
       "closedTestingEmailBtn": "✉️ Unirse a las pruebas cerradas por correo",
       "metaDescription": "StomaCare es una aplicación 100% privada para pacientes con colostomía, ileostomía o urostomía. Regla de recorte, IA nutricional y pase de baño de emergencia en 10 idiomas.",
@@ -1235,7 +1239,8 @@ window.WEB_I18N = {
       "aboutRef4Desc": "Legislación de acceso a baños y redacción de tarjetas médicas de urgencia para personas con ostomías.",
       "aboutRefVisit": "Visitar recurso oficial ↗",
       "aboutSec4Title": "4. Revisión continua y comentarios",
-      "aboutSec4Body": "StomaCare se encuentra actualmente en fase de pruebas cerradas en Google Play Store. Revisamos continuamente el contenido educativo y agradecemos los comentarios de pacientes y profesionales de enfermería en <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>."
+      "aboutSec4Body": "StomaCare se encuentra actualmente en fase de pruebas cerradas en Google Play Store. Revisamos continuamente el contenido educativo y agradecemos los comentarios de pacientes y profesionales de enfermería en <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>.",
+      "navAboutShort": "Acerca"
     },
     "it": {
       "metaTitle": "StomaCare — Vivere con sicurezza con una stomia | Assistente Medico Placca & Dieta",
@@ -1429,7 +1434,7 @@ window.WEB_I18N = {
       "medNoticeTitle": "Creata per alleviare l'ansia post-operatoria — non sostituisce il supporto medico",
       "medNoticeText": "StomaCare è nata come un compagno quotidiano rassicurante per aiutare a ridurre l'ansia e le preoccupazioni dei pazienti dopo un intervento di stomia. Non sostituisce il supporto medico professionale, la diagnosi né le cure del medico o dello stomaterapista. Rivolgiti sempre al tuo team sanitario per decisioni mediche o sintomi urgenti.",
       "closedTestingPill": "🧪 Fase di test chiuso • Resta sintonizzato",
-      "wnTestingNote": "🧪 Test chiuso su Google Play — scrivi a support@stomacare.app",
+      "wnTestingNote": "🧪 Test chiuso su Google Play — iscriviti alla lista",
       "closedTestingJoinText": "Se desideri partecipare al test chiuso, scrivici a riguardo al nostro indirizzo di supporto: <a href=\"mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing\" style=\"color:var(--accent-indigo); text-decoration:underline;\">support@stomacare.app</a>.",
       "closedTestingEmailBtn": "✉️ Partecipa al test chiuso via e-mail",
       "metaDescription": "StomaCare è un'app 100% privata per pazienti con colostomia, ileostomia e urostomia. Righello per placca, IA nutrizionale e tessera bagno d'emergenza in 10 lingue.",
@@ -1470,7 +1475,8 @@ window.WEB_I18N = {
       "aboutRef4Desc": "Normativa sull'accesso ai servizi igienici e diciture delle tessere mediche d'urgenza per persone con stomia.",
       "aboutRefVisit": "Visita la risorsa ufficiale ↗",
       "aboutSec4Title": "4. Revisione continua e feedback",
-      "aboutSec4Body": "StomaCare è attualmente nella fase di test chiuso su Google Play Store. Aggiorniamo continuamente i contenuti educativi e accogliamo con piacere suggerimenti di pazienti e stomaterapisti all'indirizzo <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>."
+      "aboutSec4Body": "StomaCare è attualmente nella fase di test chiuso su Google Play Store. Aggiorniamo continuamente i contenuti educativi e accogliamo con piacere suggerimenti di pazienti e stomaterapisti all'indirizzo <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>.",
+      "navAboutShort": "Chi siamo"
     },
     "uk": {
       "metaTitle": "StomaCare — Впевнене життя зі стомою | Медичний помічник пластини та дієти",
@@ -1664,7 +1670,7 @@ window.WEB_I18N = {
       "medNoticeTitle": "Створено для підтримки при тривозі після операції — не замінює медичну допомогу",
       "medNoticeText": "StomaCare створено як щоденного помічника, що допомагає зменшити тривогу та невпевненість пацієнтів після операції з формування стоми. Додаток не замінює професійну медичну підтримку, діагностику чи лікування у лікаря або медсестри-стоматерапевта. З будь-яких медичних питань або при тривожних симптомах завжди звертайтеся до свого лікаря.",
       "closedTestingPill": "🧪 Етап закритого тестування • Слідкуйте за оновленнями",
-      "wnTestingNote": "🧪 Закрите тестування — приєднатися: support@stomacare.app",
+      "wnTestingNote": "🧪 Закрите тестування — приєднатися до списку",
       "closedTestingJoinText": "Якщо ви хочете взяти участь у закритому тестуванні, напишіть нам щодо цього на пошту підтримки: <a href=\"mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing\" style=\"color:var(--accent-indigo); text-decoration:underline;\">support@stomacare.app</a>.",
       "closedTestingEmailBtn": "✉️ Долучитися до закритого тестування",
       "metaDescription": "StomaCare — 100% приватний щоденний помічник для людей із колостомою, ілеостомою та уростомою. Лінійка пластин, ШІ-помічник харчування та картка доступу до туалету 10 мовами.",
@@ -1705,7 +1711,8 @@ window.WEB_I18N = {
       "aboutRef4Desc": "Правові норми доступу до вбиралень і формулювання медичних карток невідкладної потреби для людей зі стомою.",
       "aboutRefVisit": "Перейти до офіційного джерела ↗",
       "aboutSec4Title": "4. Постійне вдосконалення та зворотний зв'язок",
-      "aboutSec4Body": "StomaCare зараз перебуває на етапі закритого тестування в Google Play Store. Ми регулярно перевіряємо освітні матеріали та вдячні за відгуки пацієнтів і медсестер-стоматерапевтів на пошту <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>."
+      "aboutSec4Body": "StomaCare зараз перебуває на етапі закритого тестування в Google Play Store. Ми регулярно перевіряємо освітні матеріали та вдячні за відгуки пацієнтів і медсестер-стоматерапевтів на пошту <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>.",
+      "navAboutShort": "Про нас"
     },
     "ru": {
       "metaTitle": "StomaCare — Уверенная жизнь со стомой | Медицинский помощник пластины и диеты",
@@ -1899,7 +1906,7 @@ window.WEB_I18N = {
       "medNoticeTitle": "Создано для поддержки при тревоге после операции — не заменяет медицинскую помощь",
       "medNoticeText": "StomaCare создано как ежедневный помощник, чтобы снизить тревогу и неуверенность пациентов после операции по выведению стомы. Приложение не заменяет профессиональную медицинскую поддержку, диагностику или лечение у врача или медсестры-стоматерапевта. По всем медицинским вопросам и при тревожных симптомах всегда обращайтесь к своему лечащему врачу.",
       "closedTestingPill": "🧪 Этап закрытого тестирования • Следите за новостями",
-      "wnTestingNote": "🧪 Закрытый тест в Google Play — пишите: support@stomacare.app",
+      "wnTestingNote": "🧪 Закрытый тест в Google Play — записаться в список",
       "closedTestingJoinText": "Если вы хотите принять участие в закрытом тестировании, напишите нам об этом на почту поддержки: <a href=\"mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing\" style=\"color:var(--accent-indigo); text-decoration:underline;\">support@stomacare.app</a>.",
       "closedTestingEmailBtn": "✉️ Присоединиться к закрытому тестированию",
       "metaDescription": "StomaCare — 100% приватное приложение-помощник для людей с колостомой, илеостомой и уростомой. Линейка пластин, ИИ-помощник питания и карта доступа в туалет на 10 языках.",
@@ -1940,7 +1947,8 @@ window.WEB_I18N = {
       "aboutRef4Desc": "Законодательные нормы доступа в туалет и формулировки медицинских карт срочного доступа для людей со стомой.",
       "aboutRefVisit": "Открыть официальный источник ↗",
       "aboutSec4Title": "4. Постоянное улучшение и обратная связь",
-      "aboutSec4Body": "StomaCare сейчас проходит этап закрытого тестирования в Google Play Store. Мы регулярно проверяем справочные материалы и будем рады замечаниям пациентов, близких и медсестёр-стоматерапевтов по адресу <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>."
+      "aboutSec4Body": "StomaCare сейчас проходит этап закрытого тестирования в Google Play Store. Мы регулярно проверяем справочные материалы и будем рады замечаниям пациентов, близких и медсестёр-стоматерапевтов по адресу <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>.",
+      "navAboutShort": "О нас"
     },
     "be": {
       "metaTitle": "StomaCare — Упэўненае жыццё са стомай | Медыцынскі памочнік пласціны і дыеты",
@@ -2134,7 +2142,7 @@ window.WEB_I18N = {
       "medNoticeTitle": "Створана для падтрымкі пры трывозе пасля аперацыі — не замяняе медыцынскую дапамогу",
       "medNoticeText": "StomaCare створана як штодзённы памочнік, каб знізіць трывогу і няўпэўненасць пацыентаў пасля аперацыі па вывядзенні стомы. Дадатак не замяняе прафесійную медыцынскую падтрымку, дыягностыку ці лячэнне ў лекара або медсястры-стоматэрапеўта. Па ўсіх медыцынскіх пытаннях і пры трывожных сімптомах заўсёды звяртайцеся да свайго лекара.",
       "closedTestingPill": "🧪 Этап закрытага тэставання • Сачыце за абнаўленнямі",
-      "wnTestingNote": "🧪 Закрыты тэст у Google Play — пішыце: support@stomacare.app",
+      "wnTestingNote": "🧪 Закрыты тэст у Google Play — запісацца ў спіс",
       "closedTestingJoinText": "Калі вы хочаце ўзяць удзел у закрытым тэставанні, напішыце нам пра гэта на пошту падтрымкі: <a href=\"mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing\" style=\"color:var(--accent-indigo); text-decoration:underline;\">support@stomacare.app</a>.",
       "closedTestingEmailBtn": "✉️ Далучыцца да закрытага тэставання",
       "metaDescription": "StomaCare — 100% прыватны штодзённы памочнік для людзей з каластомай, ілеастомай і ўрастомай. Лінейка пласцін, ШІ-памочнік харчавання і картка доступу ў прыбіральню на 10 мовах.",
@@ -2175,7 +2183,8 @@ window.WEB_I18N = {
       "aboutRef4Desc": "Прававыя нормы доступу ў прыбіральню і фармулёўкі медыцынскіх картак тэрміновага доступу для людзей са стомай.",
       "aboutRefVisit": "Перайсці да афіцыйнай крыніцы ↗",
       "aboutSec4Title": "4. Пастаяннае паляпшэнне і зваротная сувязь",
-      "aboutSec4Body": "StomaCare зараз знаходзіцца на этапе закрытага тэставання ў Google Play Store. Мы рэгулярна правяраем адукацыйныя матэрыялы і ўдзячныя за водгукі пацыентаў і медсясцёр-стоматэрапеўтаў на адрас <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>."
+      "aboutSec4Body": "StomaCare зараз знаходзіцца на этапе закрытага тэставання ў Google Play Store. Мы рэгулярна правяраем адукацыйныя матэрыялы і ўдзячныя за водгукі пацыентаў і медсясцёр-стоматэрапеўтаў на адрас <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>.",
+      "navAboutShort": "Пра нас"
     },
     "pt": {
       "metaTitle": "StomaCare — Viva com Confiança com uma Ostomia | Assistente de Placa e Nutrição",
@@ -2369,7 +2378,7 @@ window.WEB_I18N = {
       "medNoticeTitle": "Criado para aliviar a ansiedade pós-cirúrgica — não substitui o apoio médico",
       "medNoticeText": "O StomaCare foi criado como um companheiro diário acolhedor para ajudar a reduzir a ansiedade e a insegurança dos pacientes após a cirurgia de estomia. Não substitui o apoio médico profissional, o diagnóstico nem os cuidados do seu médico ou enfermeiro estomaterapeuta. Consulte sempre a sua equipe de saúde para decisões médicas ou sintomas urgentes.",
       "closedTestingPill": "🧪 Fase de testes fechados • Fique ligado",
-      "wnTestingNote": "🧪 Testes fechados no Google Play — participe: support@stomacare.app",
+      "wnTestingNote": "🧪 Testes fechados no Google Play — entrar na lista",
       "closedTestingJoinText": "Se quiser participar nos testes fechados, envie-nos um e-mail sobre isso para o nosso suporte: <a href=\"mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing\" style=\"color:var(--accent-indigo); text-decoration:underline;\">support@stomacare.app</a>.",
       "closedTestingEmailBtn": "✉️ Participar nos testes fechados por e-mail",
       "metaDescription": "O StomaCare é um aplicativo 100% privado para pacientes com colostomia, ileostomia e urostomia. Régua de recorte, IA nutricional e cartão de acesso ao banheiro em 10 idiomas.",
@@ -2410,7 +2419,8 @@ window.WEB_I18N = {
       "aboutRef4Desc": "Legislação de acesso a banheiros e redação de cartões médicos de urgência para pessoas com estomia.",
       "aboutRefVisit": "Visitar recurso oficial ↗",
       "aboutSec4Title": "4. Revisão contínua e feedback",
-      "aboutSec4Body": "O StomaCare está atualmente na fase de testes fechados na Google Play Store. Revisamos continuamente o conteúdo educativo e recebemos com prazer sugestões de pacientes e profissionais de estomaterapia em <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>."
+      "aboutSec4Body": "O StomaCare está atualmente na fase de testes fechados na Google Play Store. Revisamos continuamente o conteúdo educativo e recebemos com prazer sugestões de pacientes e profissionais de estomaterapia em <a href=\"mailto:support@stomacare.app\" style=\"color:var(--accent-lavender);\">support@stomacare.app</a>.",
+      "navAboutShort": "Sobre"
     }
   }
 };
