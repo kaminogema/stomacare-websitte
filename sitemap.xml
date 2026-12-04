@@ -20,7 +20,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/"/>
     <image:image>
       <image:loc>https://stomacare.app/assets/og-banner.png</image:loc>
-      <image:title>StomaCare — Daily Ostomy Companion App</image:title>
+      <image:title>StomaCare — Free Private Ostomy App for Colostomy, Ileostomy and Urostomy</image:title>
     </image:image>
   </url>
   <url>
@@ -175,6 +175,516 @@
     <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/ostomy-food-list/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-food-list/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/pl/ostomy-food-list/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-food-list/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/de/ostomy-food-list/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-food-list/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/fr/ostomy-food-list/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-food-list/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/es/ostomy-food-list/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-food-list/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/it/ostomy-food-list/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-food-list/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/uk/ostomy-food-list/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-food-list/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/ru/ostomy-food-list/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-food-list/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/be/ostomy-food-list/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-food-list/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/pt/ostomy-food-list/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-food-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-food-list/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/stoma-measuring-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/stoma-measuring-guide/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/pl/stoma-measuring-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/stoma-measuring-guide/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/de/stoma-measuring-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/stoma-measuring-guide/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/fr/stoma-measuring-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/stoma-measuring-guide/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/es/stoma-measuring-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/stoma-measuring-guide/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/it/stoma-measuring-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/stoma-measuring-guide/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/uk/stoma-measuring-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/stoma-measuring-guide/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/ru/stoma-measuring-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/stoma-measuring-guide/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/be/stoma-measuring-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/stoma-measuring-guide/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/pt/stoma-measuring-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/stoma-measuring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/stoma-measuring-guide/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/ostomy-restroom-card/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-restroom-card/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/pl/ostomy-restroom-card/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-restroom-card/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/de/ostomy-restroom-card/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-restroom-card/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/fr/ostomy-restroom-card/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-restroom-card/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/es/ostomy-restroom-card/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-restroom-card/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/it/ostomy-restroom-card/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-restroom-card/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/uk/ostomy-restroom-card/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-restroom-card/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/ru/ostomy-restroom-card/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-restroom-card/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/be/ostomy-restroom-card/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-restroom-card/"/>
+  </url>
+  <url>
+    <loc>https://stomacare.app/pt/ostomy-restroom-card/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stomacare.app/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stomacare.app/de/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stomacare.app/es/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stomacare.app/it/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://stomacare.app/be/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/ostomy-restroom-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stomacare.app/ostomy-restroom-card/"/>
   </url>
   <url>
     <loc>https://stomacare.app/about/</loc>
