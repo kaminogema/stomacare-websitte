@@ -211,6 +211,11 @@
       width: 100%;
     }
 
+    button, a, [role="button"] {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
     body {
       font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg-page);
@@ -1192,6 +1197,9 @@
       justify-content: center;
       gap: 16px;
       margin-top: 16px;
+      touch-action: manipulation;
+      -webkit-user-select: none;
+      user-select: none;
     }
     .carousel-arrow-btn {
       width: 40px;
@@ -1207,6 +1215,10 @@
       cursor: pointer;
       transition: all 0.2s;
       line-height: 1;
+      touch-action: manipulation;
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
     }
     .carousel-arrow-btn:hover, .carousel-arrow-btn:active {
       background: rgba(193, 194, 250, 0.2);
@@ -1228,6 +1240,10 @@
       border: none;
       cursor: pointer;
       position: relative;
+      touch-action: manipulation;
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
     }
     .carousel-dot::after {
       content: '';
@@ -1694,7 +1710,7 @@
         width: 100%;
         max-width: 100%;
         padding: 14px 16px;
-        font-size: 0.9rem;
+        font-size: 16px;
       }
       .waitlist-submit {
         flex: none;
@@ -1935,6 +1951,7 @@
       
       .hero-display-h1 { font-size: clamp(1.9rem, 7.5vw, 2.2rem); overflow-wrap: break-word; }
       .hero-subheading { font-size: 1rem; }
+      .search-demo-input { font-size: 16px; }
       .section-h2-large { font-size: clamp(1.55rem, 6.2vw, 1.95rem); overflow-wrap: break-word; }
       .spotlight-h2 { font-size: clamp(1.45rem, 5.8vw, 1.75rem); overflow-wrap: break-word; }
       .prefooter-wrap { padding: 48px 0; }
@@ -2280,16 +2297,16 @@
 
         <!-- Interactive Carousel Dots & Controls (Mobile) -->
         <div class="carousel-controller" id="carouselController">
-          <button class="carousel-arrow-btn" onclick="prevMockup()" aria-label="Previous screenshot">‹</button>
+          <button type="button" class="carousel-arrow-btn" onclick="prevMockup()" aria-label="Previous screenshot">‹</button>
           <div class="carousel-dots-row" id="carouselDots">
-            <button class="carousel-dot active" onclick="goToMockup(0)" aria-label="Screen 1"></button>
-            <button class="carousel-dot" onclick="goToMockup(1)" aria-label="Screen 2"></button>
-            <button class="carousel-dot" onclick="goToMockup(2)" aria-label="Screen 3"></button>
-            <button class="carousel-dot" onclick="goToMockup(3)" aria-label="Screen 4"></button>
-            <button class="carousel-dot" onclick="goToMockup(4)" aria-label="Screen 5"></button>
-            <button class="carousel-dot" onclick="goToMockup(5)" aria-label="Screen 6"></button>
+            <button type="button" class="carousel-dot active" onclick="goToMockup(0)" aria-label="Screen 1"></button>
+            <button type="button" class="carousel-dot" onclick="goToMockup(1)" aria-label="Screen 2"></button>
+            <button type="button" class="carousel-dot" onclick="goToMockup(2)" aria-label="Screen 3"></button>
+            <button type="button" class="carousel-dot" onclick="goToMockup(3)" aria-label="Screen 4"></button>
+            <button type="button" class="carousel-dot" onclick="goToMockup(4)" aria-label="Screen 5"></button>
+            <button type="button" class="carousel-dot" onclick="goToMockup(5)" aria-label="Screen 6"></button>
           </div>
-          <button class="carousel-arrow-btn" onclick="nextMockup()" aria-label="Next screenshot">›</button>
+          <button type="button" class="carousel-arrow-btn" onclick="nextMockup()" aria-label="Next screenshot">›</button>
         </div>
       </div>
 
@@ -4011,6 +4028,22 @@
             }
           }, 50);
         }, { passive: true });
+      }
+
+      // Prevent iOS Safari / WKWebView double-tap zoom on rapid carousel arrow & dot taps
+      const carouselCtrl = document.getElementById('carouselController');
+      if (carouselCtrl) {
+        let ctrlTouchMoved = false;
+        carouselCtrl.addEventListener('touchstart', () => { ctrlTouchMoved = false; }, { passive: true });
+        carouselCtrl.addEventListener('touchmove', () => { ctrlTouchMoved = true; }, { passive: true });
+        carouselCtrl.addEventListener('touchend', (e) => {
+          if (ctrlTouchMoved) return;
+          const btn = e.target.closest('button');
+          if (btn) {
+            e.preventDefault();
+            btn.click();
+          }
+        }, { passive: false });
       }
 
       window.openWhatsNewModal = function() {
