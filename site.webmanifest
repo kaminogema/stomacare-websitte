@@ -1,0 +1,31 @@
+{
+  "name": "StomaCare",
+  "short_name": "StomaCare",
+  "description": "Daily ostomy companion app for colostomy, ileostomy, and urostomy patients. 100% on-device privacy.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b1d",
+  "theme_color": "#0b0b1d",
+  "icons": [
+    {
+      "src": "/assets/icon-48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

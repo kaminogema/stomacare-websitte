@@ -3,18 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title data-i18n="metaTitle">StomaCare — Living Confidently with an Ostomy | Medical Pouch & Nutrition Companion</title>
-  <meta name="description" content="StomaCare is the world's most comprehensive medical companion app for colostomy, ileostomy, and urostomy patients. 100% on-device privacy, wafer sizing ruler, blockage prevention AI, and emergency restroom access pass.">
+  <title data-i18n="metaTitle">StomaCare — Living Confidently with an Ostomy | Medical Pouch &amp; Nutrition Companion</title>
+  <meta name="description" content="StomaCare is a 100% private daily companion app for colostomy, ileostomy, and urostomy patients. Wafer sizing ruler, food blockage AI, and 10-language emergency restroom pass.">
   <meta name="keywords" content="ostomy app, colostomy companion, ileostomy care, stoma wafer sizing, stoma nutrition, stoma blockage prevention, restroom pass, peristomal skin care">
   
   <!-- Favicons for Google Search & All Browsers -->
-  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="shortcut icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/icon-48.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
   <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="manifest" href="/site.webmanifest">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,30 +31,34 @@
   
   <!-- Multilingual SEO Hreflang Alternates -->
   <link rel="alternate" hreflang="en" href="https://stomacare.app/">
-  <link rel="alternate" hreflang="pl" href="https://stomacare.app/">
-  <link rel="alternate" hreflang="de" href="https://stomacare.app/">
-  <link rel="alternate" hreflang="fr" href="https://stomacare.app/">
-  <link rel="alternate" hreflang="es" href="https://stomacare.app/">
-  <link rel="alternate" hreflang="it" href="https://stomacare.app/">
-  <link rel="alternate" hreflang="uk" href="https://stomacare.app/">
-  <link rel="alternate" hreflang="ru" href="https://stomacare.app/">
-  <link rel="alternate" hreflang="be" href="https://stomacare.app/">
-  <link rel="alternate" hreflang="pt" href="https://stomacare.app/">
+  <link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/">
+  <link rel="alternate" hreflang="de" href="https://stomacare.app/de/">
+  <link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/">
+  <link rel="alternate" hreflang="es" href="https://stomacare.app/es/">
+  <link rel="alternate" hreflang="it" href="https://stomacare.app/it/">
+  <link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/">
+  <link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/">
+  <link rel="alternate" hreflang="be" href="https://stomacare.app/be/">
+  <link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/">
   <link rel="alternate" hreflang="x-default" href="https://stomacare.app/">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://stomacare.app/">
-  <meta property="og:title" content="StomaCare — Living Confidently with an Ostomy | Medical Pouch & Nutrition Companion">
-  <meta property="og:description" content="The all-in-one daily ostomy companion. 100% on-device medical privacy, wafer sizing ruler, blockage prevention AI, and emergency restroom access pass.">
-  <meta property="og:image" content="https://stomacare.app/assets/icon.png">
+  <meta property="og:title" content="StomaCare — Living Confidently with an Ostomy | Medical Pouch &amp; Nutrition Companion">
+  <meta property="og:description" content="StomaCare is a 100% private daily companion app for colostomy, ileostomy, and urostomy patients. Wafer sizing ruler, food blockage AI, and 10-language emergency restroom pass.">
+  <meta property="og:image" content="https://stomacare.app/assets/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="StomaCare — Daily Ostomy Companion App with 100% On-Device Privacy">
   <meta property="og:site_name" content="StomaCare">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="StomaCare — Living Confidently with an Ostomy">
-  <meta name="twitter:description" content="100% on-device medical privacy ostomy companion app. Wafer sizing ruler, food blockage AI, emergency restroom pass.">
-  <meta name="twitter:image" content="https://stomacare.app/assets/icon.png">
+  <meta name="twitter:title" content="StomaCare — Living Confidently with an Ostomy | Medical Pouch &amp; Nutrition Companion">
+  <meta name="twitter:description" content="StomaCare is a 100% private daily companion app for colostomy, ileostomy, and urostomy patients. Wafer sizing ruler, food blockage AI, and 10-language emergency restroom pass.">
+  <meta name="twitter:image" content="https://stomacare.app/assets/og-banner.png">
 
   <!-- Structured Data: SoftwareApplication & MedicalWebPage & FAQPage Schema -->
   <script type="application/ld+json">
@@ -69,12 +75,6 @@
           "price": "0",
           "priceCurrency": "USD"
         },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "ratingCount": "128"
-        },
-        "downloadUrl": "https://stomacare.app/StomaCare.apk",
         "featureList": [
           "Wafer Sizing Digital Ruler & Shrinkage Tracker",
           "Ostomy Blockage Hazard Food AI",
@@ -138,9 +138,15 @@
         ]
       },
       {
+        "@type": "WebSite",
+        "name": "StomaCare",
+        "alternateName": ["StomaCare™", "stomacare.app"],
+        "url": "https://stomacare.app/"
+      },
+      {
         "@type": "Organization",
-        "name": "StomaCare™",
-        "alternateName": "StomaCare",
+        "name": "StomaCare",
+        "alternateName": "StomaCare™",
         "url": "https://stomacare.app/",
         "logo": {
           "@type": "ImageObject",
@@ -1568,6 +1574,80 @@
       box-shadow: 0 14px 35px rgba(11, 11, 29, 0.45);
     }
 
+    /* Closed Testing & Launch Waitlist Form */
+    .waitlist-form {
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 540px;
+      margin: 6px auto 12px auto;
+    }
+    .waitlist-input {
+      flex: 1;
+      min-width: 0;
+      padding: 15px 20px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(11, 11, 29, 0.18);
+      background: #ffffff;
+      color: var(--text-dark);
+      font-family: inherit;
+      font-size: 0.96rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .waitlist-input::placeholder {
+      color: #6b6b88;
+    }
+    .waitlist-input:focus {
+      border-color: var(--accent-indigo);
+      box-shadow: 0 0 0 4px rgba(59, 59, 195, 0.14);
+    }
+    .waitlist-submit {
+      border: none;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+    .waitlist-submit:disabled {
+      opacity: 0.7;
+      cursor: wait;
+    }
+    .waitlist-status {
+      font-size: 0.9rem;
+      font-weight: 600;
+      min-height: 22px;
+      margin: 4px 0 8px 0;
+      line-height: 1.5;
+    }
+    .waitlist-status.success { color: #047857; }
+    .waitlist-status.info { color: #3b3bc3; }
+    .waitlist-status.error { color: #be123c; }
+    .waitlist-privacy-note {
+      font-size: 0.8rem;
+      color: var(--text-dark-muted);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .waitlist-hp {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+    @media (max-width: 640px) {
+      .waitlist-form {
+        flex-direction: column;
+      }
+      .waitlist-submit {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
 
     /* FAQ Section */
     .faq-section {
@@ -1653,6 +1733,55 @@
       padding-top: 20px;
     }
 
+    /* Post-Surgery Companion & Medical Support Notice Banner */
+    .medical-notice-section {
+      padding: 0 0 56px 0;
+      position: relative;
+      z-index: 2;
+    }
+    .medical-notice-card {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      padding: 24px 28px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, rgba(111, 112, 233, 0.12), rgba(18, 18, 38, 0.88));
+      border: 1px solid rgba(193, 194, 250, 0.28);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .medical-notice-icon {
+      flex-shrink: 0;
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: rgba(193, 194, 250, 0.14);
+      border: 1px solid rgba(193, 194, 250, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+    }
+    .medical-notice-content {
+      flex: 1;
+    }
+    .medical-notice-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-light);
+      margin-bottom: 6px;
+      letter-spacing: -0.01em;
+    }
+    .medical-notice-text {
+      font-size: 0.9rem;
+      color: var(--text-dim);
+      line-height: 1.65;
+      margin: 0;
+    }
+
     /* Responsive Media Queries */
     @media (max-width: 1240px) {
       .nav-links { display: none !important; }
@@ -1677,6 +1806,19 @@
     }
 
     @media (max-width: 768px) {
+      .medical-notice-section {
+        padding: 0 0 42px 0;
+      }
+      .medical-notice-card {
+        flex-direction: column;
+        gap: 14px;
+        padding: 20px 18px;
+      }
+      .medical-notice-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.15rem;
+      }
       .steps-workflow-section {
         padding: 58px 0 68px 0 !important;
       }
@@ -1847,8 +1989,8 @@
 
   <!-- Top Announcement Bar -->
   <div class="top-announcement">
-    <span data-i18n="topBarText">✨ StomaCare 1.0 Release • 100% On-Device Medical Privacy • 10 Languages</span>
-    <a href="#download" data-i18n="navDownload">Download App →</a>
+    <span data-i18n="topBarText">🧪 StomaCare is in Closed Testing on Google Play Store • 100% On-Device Privacy • 10 Languages</span>
+    <a href="#download" data-i18n="navDownload">Closed Testing →</a>
   </div>
 
   <!-- Ambient Glows -->
@@ -1890,7 +2032,7 @@
         </div>
 
         <a href="#download" class="btn-pill-lavender" data-i18n="navDownload">
-          <span>Get StomaCare</span>
+          <span>Closed Testing →</span>
         </a>
 
         <!-- Mobile Hamburger Toggle -->
@@ -1919,13 +2061,14 @@
       <a href="#sizing-ruler" class="mob-link" data-i18n="navRuler" onclick="closeMobileMenu()">Sizing Ruler</a>
       <a href="#nutrition" class="mob-link" data-i18n="navNutrition" onclick="closeMobileMenu()">Nutrition AI</a>
       <a href="#toilets" class="mob-link" data-i18n="navToilets" onclick="closeMobileMenu()">Restroom Radar</a>
+      <a href="/about/" class="mob-link" data-i18n="navAbout" onclick="closeMobileMenu()">About &amp; Sources</a>
       <a href="/privacy" class="mob-link" data-i18n="navPrivacy" onclick="closeMobileMenu()">Privacy Policy</a>
       <div style="margin-top: 14px;">
         <span style="font-size:0.82rem; font-weight:700; color:var(--accent-lavender); text-transform:uppercase; letter-spacing:0.05em;" data-i18n="drawerLangTitle">Languages:</span>
         <div id="mobileLangGrid" style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px;"></div>
       </div>
-      <a href="StomaCare.apk" class="btn-pill-lavender plausible-event-name=apk-download plausible-event-name--apk-download" download onclick="if(window.plausible)plausible('apk-download')" style="margin-top:16px; justify-content:center; display:flex;" data-i18n="btnDownloadApk">
-        📥 Download APK for Android
+      <a href="#download" class="btn-pill-lavender" onclick="closeMobileMenu()" style="margin-top:16px; justify-content:center; display:flex;" data-i18n="btnDownloadApk">
+        🧪 Closed Testing on Google Play
       </a>
     </div>
   </div>
@@ -1970,7 +2113,7 @@
       <!-- Hero Action Buttons -->
       <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 24px;">
         <a href="#download" class="btn-hero-primary" data-i18n="btnDownloadFree">
-          <span>Download StomaCare</span>
+          <span>Google Play Closed Testing</span>
           <span>→</span>
         </a>
         <a href="#features" class="btn-hero-secondary" data-i18n="btnExploreFeatures">
@@ -2083,6 +2226,20 @@
         </div>
       </div>
 
+    </div>
+  </section>
+
+  <!-- Post-Surgery Companion & Medical Support Notice -->
+  <section id="medical-notice" class="medical-notice-section" aria-label="Medical Support Notice">
+    <div class="container">
+      <div class="medical-notice-card">
+        <div class="medical-notice-icon" aria-hidden="true">💜</div>
+        <div class="medical-notice-content">
+          <h2 class="medical-notice-title" data-i18n="medNoticeTitle">Built to Ease Post-Surgery Anxiety — Not a Replacement for Medical Support</h2>
+          <p class="medical-notice-text" data-i18n="medNoticeText">StomaCare was created as a reassuring daily companion to help support patients experiencing anxiety after ostomy surgery. It does not replace professional medical support, diagnosis, or care from your doctor or stoma care nurse. Always consult your healthcare team regarding medical decisions or urgent symptoms.</p>
+          <a href="/about/" style="display:inline-flex; align-items:center; gap:6px; margin-top:10px; font-size:0.86rem; font-weight:600; color:var(--accent-lavender); text-decoration:none;" data-i18n="medNoticeAboutLink">Read our story &amp; clinical sources →</a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -2488,19 +2645,24 @@
     </div>
   </section>
 
-  <!-- Pre-Footer Download Panel -->
+  <!-- Pre-Footer Release Status Panel -->
   <section id="download" class="prefooter-wrap">
     <div class="container">
       <div class="prefooter-card">
         <div class="prefooter-left-col" style="max-width:680px; margin:0 auto; text-align:center; display:flex; flex-direction:column; align-items:center;">
-          <span class="section-label-pill" style="color:var(--accent-indigo); background:rgba(59,59,195,0.1); border-color:rgba(59,59,195,0.25);" data-i18n="prefooterBadge">Free Android Download</span>
-          <h2 class="prefooter-h2" data-i18n="prefooterHeading">Reclaim Your Freedom and Peace of Mind Today</h2>
-          <p class="prefooter-p" data-i18n="prefooterSub">Download the direct APK now. 100% private, on-device local storage. No signups, no subscriptions, no ads.</p>
-          <div style="display:flex; justify-content:center; width:100%; margin-top:10px;">
-            <a href="StomaCare.apk" class="btn-prefooter-dark plausible-event-name=apk-download plausible-event-name--apk-download" download onclick="if(window.plausible)plausible('apk-download')" data-i18n="btnDownloadApk">
-              <span>📥 Download APK for Android</span>
-            </a>
-          </div>
+          <span class="section-label-pill" style="color:var(--accent-indigo); background:rgba(59,59,195,0.1); border-color:rgba(59,59,195,0.25);" data-i18n="prefooterBadge">Google Play Store • Closed Testing</span>
+          <h2 class="prefooter-h2" data-i18n="prefooterHeading">Currently in Closed Testing on Google Play Store</h2>
+          <p class="prefooter-p" style="margin-bottom:18px;" data-i18n="prefooterSub">StomaCare is currently in the closed testing phase on Google Play Store. We'll keep you updated once it's released — stay tuned!</p>
+          <form id="waitlistForm" class="waitlist-form" onsubmit="submitWaitlistForm(event)" novalidate>
+            <input type="text" id="waitlistHp" class="waitlist-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="email" id="waitlistEmail" class="waitlist-input" required autocomplete="email" placeholder="Enter your email for launch &amp; testing updates" aria-label="Email address" data-i18n-placeholder="waitlistPlaceholder">
+            <button type="submit" id="waitlistSubmitBtn" class="btn-prefooter-dark waitlist-submit" data-i18n="waitlistBtn">Notify Me / Join Testing</button>
+          </form>
+          <div id="waitlistStatus" class="waitlist-status" role="status" aria-live="polite"></div>
+          <p class="waitlist-privacy-note" data-i18n="waitlistPrivacyNote">Used only to invite you to Google Play closed testing &amp; notify you on launch. Zero spam, never shared.</p>
+          <p style="font-size:0.9rem; color:var(--text-dark); font-weight:600; margin-bottom:0; line-height:1.55;" data-i18n="closedTestingJoinText">
+            If you want to take part in closed testing, please email us regarding it at our support email: <a href="mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing" style="color:var(--accent-indigo); text-decoration:underline;">support@stomacare.app</a>.
+          </p>
         </div>
       </div>
     </div>
@@ -2576,6 +2738,7 @@
         <ul class="footer-links-list">
           <li><a href="#features" data-i18n="navFeatures">Features</a></li>
           <li><a href="#medical-pass" data-i18n="navPass">Medical Pass</a></li>
+          <li><a href="/about/" data-i18n="navAbout">About &amp; Sources</a></li>
           <li><a href="/privacy" data-i18n="navPrivacy">Privacy Policy</a></li>
           <li class="footer-contact-item"><a href="mailto:support@stomacare.app" data-i18n="footerContact">Contact: support@stomacare.app</a></li>
         </ul>
@@ -2583,7 +2746,7 @@
 
       <div class="footer-disclaimer-text">
         <p data-i18n="footerDisclaimer">
-          Medical Disclaimer: StomaCare is designed for informational and daily self-management support. It is not a certified medical device and does not diagnose, treat, or replace professional medical care. In case of suspected bowel obstruction, stoma necrosis, persistent bleeding, or severe abdominal pain, seek emergency medical services immediately.
+          Medical Disclaimer: StomaCare was created to help ease post-surgery patient anxiety and support daily self-management. It is not a certified medical device and does not diagnose, treat, or replace professional medical support or advice from your doctor or stoma care nurse. In case of suspected bowel obstruction, stoma necrosis, persistent bleeding, or severe abdominal pain, seek emergency medical services immediately.
         </p>
         <p style="margin-top: 8px; font-size: 0.78rem; opacity: 0.9;" data-i18n="footerNonAffiliation">
           StomaCare is an independent mobile application and website. It is not affiliated with, sponsored by, or endorsed by Coloplast A/S, ConvaTec, Hollister Inc., or B. Braun.
@@ -2598,7 +2761,7 @@
   <!-- Sticky "What's New?" Button -->
   <button class="btn-whats-new-sticky" onclick="openWhatsNewModal()">
     <span data-i18n="whatsNewBtn">✨ What's New?</span>
-    <span class="wn-pill-badge">v1.0.10</span>
+    <span class="wn-pill-badge">v1.0.13</span>
   </button>
 
   <!-- What's New Modal -->
@@ -2607,12 +2770,12 @@
       <div class="modal-header">
         <div style="display:flex; align-items:center; gap:8px;">
           <h3 style="font-size:1.15rem; font-weight:800; color:var(--text-light); margin:0;" data-i18n="whatsNewModalTitle">✨ What's New in StomaCare</h3>
-          <span class="wn-pill-badge">v1.0.10</span>
+          <span class="wn-pill-badge">v1.0.13</span>
         </div>
         <button onclick="closeWhatsNewModal()" style="background:transparent; border:none; color:var(--text-dim); font-size:1.4rem; cursor:pointer; padding:4px 8px; line-height:1;">✕</button>
       </div>
       <div class="modal-body">
-        <p style="font-size:0.85rem; color:var(--text-dim); margin-bottom:16px;" data-i18n="whatsNewSub">Latest enhancements & features in Version 1.0.10</p>
+        <p style="font-size:0.85rem; color:var(--text-dim); margin-bottom:16px;" data-i18n="whatsNewSub">Latest enhancements & features in Version 1.0.13</p>
         
         <div class="wn-feat-item">
           <div class="wn-feat-icon">🤖</div>
@@ -2646,9 +2809,9 @@
           </div>
         </div>
       </div>
-      <div class="modal-footer">
-        <a href="StomaCare.apk" class="btn-pill-lavender app-download btn-download plausible-event-name=apk-download plausible-event-name--apk-download" download onclick="if(window.plausible){window.plausible('apk-download');} setTimeout(closeWhatsNewModal, 300);" style="padding:8px 16px; font-size:0.85rem;" data-i18n="btnDownloadApk">
-          📥 Download APK for Android
+      <div class="modal-footer" style="justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <a href="#download" onclick="closeWhatsNewModal()" style="display:inline-flex; align-items:center; gap:6px; font-size:0.8rem; font-weight:600; color:var(--accent-lavender); background:rgba(193,194,250,0.12); border:1px solid rgba(193,194,250,0.28); padding:6px 12px; border-radius:999px; text-decoration:none;" data-i18n="wnTestingNote">
+          🧪 Closed testing on Google Play — join via support@stomacare.app
         </a>
         <button class="btn-pill-lavender" onclick="closeWhatsNewModal()" style="background:rgba(255,255,255,0.08); border-color:rgba(255,255,255,0.15); color:var(--text-light); padding:8px 16px; font-size:0.85rem;" data-i18n="wnCloseBtn">
           Close
@@ -2691,9 +2854,30 @@
       const mobileDrawer = document.getElementById('mobileDrawer');
       const drawerBackdrop = document.getElementById('drawerBackdrop');
 
+      const pathLangMatch = window.location.pathname.match(/^\/(pl|de|fr|es|it|uk|ru|be|pt)(?:\/|$)/);
+      const urlLang = pathLangMatch ? pathLangMatch[1] : null;
+      const pageLangAttr = document.documentElement.getAttribute('data-page-lang');
       const savedLang = localStorage.getItem('stoma_web_lang');
       const browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
-      let activeLang = savedLang || (i18n.translations[browserLang] ? browserLang : 'en');
+      let activeLang = urlLang || pageLangAttr || savedLang || (i18n.translations[browserLang] ? browserLang : 'en');
+
+      function getLocalizedHomeUrl(code) {
+        if (window.location.protocol === 'file:') return null;
+        return (code === 'en' ? '/' : '/' + code + '/') + (window.location.hash || '');
+      }
+
+      function switchLanguage(langCode) {
+        if (!i18n.translations[langCode]) langCode = 'en';
+        localStorage.setItem('stoma_web_lang', langCode);
+        const target = getLocalizedHomeUrl(langCode);
+        const currentBase = window.location.pathname.replace(/index\.html$/, '');
+        const targetBase = langCode === 'en' ? '/' : '/' + langCode + '/';
+        if (target && currentBase !== targetBase) {
+          window.location.href = target;
+          return;
+        }
+        setLanguage(langCode);
+      }
 
       function buildLangMenus() {
         langDropdown.innerHTML = '';
@@ -2704,7 +2888,7 @@
           const opt = document.createElement('button');
           opt.className = 'lang-item-btn' + (l.code === activeLang ? ' active' : '');
           opt.innerHTML = getFlagHtml(l.code) + '<span style="font-weight:500;">' + l.native + '</span>';
-          opt.onclick = () => setLanguage(l.code);
+          opt.onclick = () => switchLanguage(l.code);
           langDropdown.appendChild(opt);
 
           // Mobile Drawer Grid button
@@ -2718,12 +2902,64 @@
           mOpt.style.borderRadius = '10px';
           mOpt.innerHTML = getFlagHtml(l.code) + '<span style="font-weight:500; font-size:0.86rem;">' + l.native + '</span>';
           mOpt.onclick = () => {
-            setLanguage(l.code);
+            switchLanguage(l.code);
             closeMobileMenu();
           };
           mobileLangGrid.appendChild(mOpt);
         });
       }
+
+      window.submitWaitlistForm = async function(e) {
+        e.preventDefault();
+        const emailInput = document.getElementById('waitlistEmail');
+        const hpInput = document.getElementById('waitlistHp');
+        const submitBtn = document.getElementById('waitlistSubmitBtn');
+        const statusEl = document.getElementById('waitlistStatus');
+        const dict = i18n.translations[activeLang] || i18n.translations.en;
+
+        const email = (emailInput.value || '').trim().toLowerCase();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+          statusEl.className = 'waitlist-status error';
+          statusEl.textContent = dict.waitlistInvalid || 'Please enter a valid email address.';
+          emailInput.focus();
+          return;
+        }
+
+        const originalLabel = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.textContent = dict.waitlistSending || 'Submitting...';
+        statusEl.className = 'waitlist-status info';
+        statusEl.textContent = '';
+
+        try {
+          const res = await fetch('https://stomacare-ai.kseniiakopetska.workers.dev/waitlist', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              email: email,
+              lang: activeLang,
+              website: hpInput ? hpInput.value : ''
+            })
+          });
+          const data = await res.json().catch(() => ({}));
+          if (res.ok && data.ok) {
+            statusEl.className = 'waitlist-status success';
+            statusEl.textContent = data.alreadyRegistered
+              ? (dict.waitlistAlready || "You're already on the list! We'll notify you as soon as StomaCare launches.")
+              : (dict.waitlistSuccess || "You're on the list! We'll send you closed testing & Google Play launch updates.");
+            emailInput.value = '';
+            if (window.plausible) window.plausible('waitlist-signup');
+          } else {
+            throw new Error(data.error || 'Waitlist endpoint unavailable');
+          }
+        } catch (err) {
+          statusEl.className = 'waitlist-status error';
+          statusEl.innerHTML = dict.waitlistError || 'Could not submit right now. Please email <a href="mailto:support@stomacare.app?subject=StomaCare%20Closed%20Testing" style="color:var(--accent-indigo);text-decoration:underline;">support@stomacare.app</a> directly.';
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalLabel;
+        }
+      };
 
       function setLanguage(langCode) {
         if (!i18n.translations[langCode]) langCode = 'en';

@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="pt" data-page-lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Política de Privacidade e Segurança de Dados — StomaCare</title>
+  <meta name="description" content="O StomaCare foi arquitetado sob o modelo zero-knowledge. NÃO solicitamos contas de usuário, e-mails ou senhas. 100% dos seus dados de saúde residem exclusivamente no seu próprio aparelho físico.">
+  <link rel="canonical" href="https://stomacare.app/pt/privacy/">
+  <link rel="alternate" hreflang="en" href="https://stomacare.app/privacy/">
+  <link rel="alternate" hreflang="pl" href="https://stomacare.app/pl/privacy/">
+  <link rel="alternate" hreflang="de" href="https://stomacare.app/de/privacy/">
+  <link rel="alternate" hreflang="fr" href="https://stomacare.app/fr/privacy/">
+  <link rel="alternate" hreflang="es" href="https://stomacare.app/es/privacy/">
+  <link rel="alternate" hreflang="it" href="https://stomacare.app/it/privacy/">
+  <link rel="alternate" hreflang="uk" href="https://stomacare.app/uk/privacy/">
+  <link rel="alternate" hreflang="ru" href="https://stomacare.app/ru/privacy/">
+  <link rel="alternate" hreflang="be" href="https://stomacare.app/be/privacy/">
+  <link rel="alternate" hreflang="pt" href="https://stomacare.app/pt/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://stomacare.app/privacy/">
+  <!-- Favicons for Google Search & All Browsers -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/icon-48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:url" content="https://stomacare.app/pt/privacy/">
+  <meta property="og:title" content="Política de Privacidade e Segurança de Dados — StomaCare">
+  <meta property="og:description" content="O StomaCare foi arquitetado sob o modelo zero-knowledge. NÃO solicitamos contas de usuário, e-mails ou senhas. 100% dos seus dados de saúde residem exclusivamente no seu próprio aparelho físico.">
+  <meta property="og:image" content="https://stomacare.app/assets/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="StomaCare — Privacy Policy & Medical Data Safety">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Política de Privacidade e Segurança de Dados — StomaCare">
+  <meta name="twitter:description" content="O StomaCare foi arquitetado sob o modelo zero-knowledge. NÃO solicitamos contas de usuário, e-mails ou senhas. 100% dos seus dados de saúde residem exclusivamente no seu próprio aparelho físico.">
+  <meta name="twitter:image" content="https://stomacare.app/assets/og-banner.png">
+
+  <!-- Schema.org WebPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy & Medical Data Safety — StomaCare",
+    "description": "StomaCare Privacy Policy, Data Safety disclosure for Google Play, and Medical Disclaimer. 100% on-device medical data isolation.",
+    "url": "https://stomacare.app/privacy",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "StomaCare",
+      "url": "https://stomacare.app/"
+    }
+  }
+  </script>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Privacy-friendly analytics by Plausible -->
+  <script async src="https://plausible.io/js/pa-0kMrFeB0vyAMLHruNVQ3i.js"></script>
+  <script>
+    window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+    plausible.init()
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #0b0b1d;
+      --bg-surface: #121226;
+      --bg-card: rgba(18, 18, 38, 0.65);
+      --text-light: #f5f2fe;
+      --text-muted: #8e8ea8;
+      --text-dim: #646482;
+      --accent-lavender: #c1c2fa;
+      --accent-lavender-glow: rgba(193, 194, 250, 0.35);
+      --border-hairline: rgba(245, 242, 254, 0.12);
+      --radius-pill: 9999px;
+      --radius-card: 24px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      overflow-x: hidden;
+      max-width: 100vw;
+      width: 100%;
+    }
+    body {
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-light);
+      line-height: 1.75;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Top Announcement Bar */
+    .top-announcement {
+      background: linear-gradient(90deg, #13132e, #222248, #13132e);
+      border-bottom: 1px solid rgba(193, 194, 250, 0.15);
+      padding: 10px 16px;
+      font-size: 0.82rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: #e2e8f0;
+      text-align: center;
+      position: relative;
+      z-index: 990;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .top-announcement a {
+      color: var(--accent-lavender);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    /* Floating Capsule Navbar */
+    .navbar-wrapper {
+      position: sticky;
+      top: 16px;
+      z-index: 999;
+      padding: 0 16px;
+      margin-top: 14px;
+      margin-bottom: 24px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .siteheader {
+      max-width: 1140px;
+      margin: 0 auto;
+      background: rgba(11, 11, 29, 0.85);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-pill);
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-light);
+      flex-shrink: 0;
+    }
+    .brand-logo-img {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      box-shadow: 0 0 18px rgba(193, 194, 250, 0.4);
+    }
+    .brand-text {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+    .brand-pill {
+      font-size: 0.62rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-lavender);
+      background: rgba(193, 194, 250, 0.15);
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(193, 194, 250, 0.3);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      list-style: none;
+      flex-shrink: 0;
+      margin: 0;
+      padding: 0;
+      line-height: 1;
+    }
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.84rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: #ffffff;
+    }
+    .nav-link.active {
+      color: var(--accent-lavender);
+    }
+
+    .nav-right-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    /* Language Switcher Dropdown */
+    .lang-wrapper {
+      position: relative;
+    }
+    .btn-lang-pill {
+      background: rgba(245, 242, 254, 0.08);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-light);
+      padding: 7px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s;
+    }
+    .btn-lang-pill:hover {
+      background: rgba(245, 242, 254, 0.16);
+      border-color: rgba(193, 194, 250, 0.4);
+    }
+    .lang-menu-drop {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      background: #101026;
+      border: 1px solid var(--border-hairline);
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.85);
+      padding: 8px;
+      min-width: 185px;
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      z-index: 1000;
+      backdrop-filter: blur(20px);
+    }
+    .lang-menu-drop.active {
+      display: flex;
+    }
+    .lang-item-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 500;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: all 0.15s;
+    }
+    .lang-item-btn:hover, .lang-item-btn.active {
+      background: rgba(193, 194, 250, 0.15);
+      color: #ffffff;
+    }
+
+    .btn-pill-lavender {
+      background: var(--accent-lavender);
+      color: #0b0b1d;
+      padding: 7px 15px;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      font-size: 0.83rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 16px var(--accent-lavender-glow);
+      white-space: nowrap;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: rgba(245, 242, 254, 0.08);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-light);
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      line-height: 1;
+      padding: 0;
+      flex-shrink: 0;
+    }
+
+    /* Mobile Drawer with Always-Visible Sticky Header */
+    .drawer-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(6px);
+      z-index: 1000;
+    }
+    .drawer-backdrop.active {
+      display: block;
+    }
+    .mobile-drawer-menu {
+      display: none;
+      position: fixed;
+      top: 14px;
+      left: 12px;
+      right: 12px;
+      max-height: calc(100vh - 28px);
+      background: rgba(13, 13, 33, 0.98);
+      border: 1px solid var(--border-hairline);
+      border-radius: 24px;
+      z-index: 1001;
+      backdrop-filter: blur(32px);
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.95);
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .mobile-drawer-menu.open {
+      display: flex;
+    }
+    .drawer-header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-hairline);
+      background: rgba(19, 19, 44, 0.9);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .drawer-header-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .drawer-logo-img {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+    }
+    .drawer-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    .drawer-close-btn {
+      background: rgba(244, 63, 94, 0.18);
+      border: 1px solid rgba(244, 63, 94, 0.4);
+      color: #fda4af;
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+    .drawer-close-btn:hover {
+      background: rgba(244, 63, 94, 0.35);
+      color: #ffffff;
+    }
+    .drawer-body {
+      padding: 16px 18px 24px 18px;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .mob-link {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 0.98rem;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 12px;
+    }
+    .mob-link:hover {
+      background: rgba(193, 194, 250, 0.12);
+    }
+
+    /* Content Styling */
+    .container { max-width: 880px; margin: 0 auto; padding: 0 24px; width: 100%; box-sizing: border-box; }
+    .content-panel {
+      background: var(--bg-surface);
+      border-radius: var(--radius-card);
+      padding: 48px;
+      margin: 20px 0 80px 0;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+      border: 1px solid var(--border-hairline);
+      word-break: break-word;
+      overflow-wrap: break-word;
+    }
+    h1 { font-size: 2.3rem; font-weight: 800; margin-bottom: 8px; color: #ffffff; letter-spacing: -0.02em; }
+    .meta { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 32px; border-bottom: 1px solid var(--border-hairline); padding-bottom: 16px; }
+    h2 { font-size: 1.35rem; font-weight: 700; margin-top: 36px; margin-bottom: 14px; color: var(--accent-lavender); }
+    p, ul, ol { margin-bottom: 18px; color: #cbd5e1; font-size: 0.98rem; }
+    ul, ol { padding-left: 24px; }
+    li { margin-bottom: 10px; }
+    .callout {
+      background: rgba(193, 194, 250, 0.08);
+      border-left: 4px solid var(--accent-lavender);
+      padding: 18px 22px;
+      border-radius: 0 16px 16px 0;
+      margin: 24px 0;
+    }
+    .badge-privacy {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.15);
+      color: #10b981;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-hairline);
+      background: rgba(8, 8, 20, 0.85);
+      padding: 40px 0 30px 0;
+      margin-top: auto;
+    }
+    .footer-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-links-list {
+      display: flex;
+      gap: 20px 24px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .footer-links-list a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.88rem;
+      transition: color 0.2s;
+    }
+    .footer-links-list a:hover {
+      color: var(--accent-lavender);
+    }
+    .footer-disclaimer-text {
+      color: var(--text-dim);
+      font-size: 0.8rem;
+      line-height: 1.6;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 16px;
+    }
+
+    @media (max-width: 1180px) {
+      .nav-links { display: none !important; }
+      .mobile-toggle { display: inline-flex !important; }
+      .siteheader .btn-pill-lavender { display: none !important; }
+      .brand-pill { display: none !important; }
+    }
+
+    @media (max-width: 768px) {
+      .top-announcement {
+        padding: 10px 14px;
+        font-size: 0.76rem;
+        line-height: 1.45;
+        gap: 6px 12px;
+      }
+      .navbar-wrapper {
+        padding: 0 12px;
+        margin-top: 18px;
+        margin-bottom: 22px;
+        top: 12px;
+      }
+      .siteheader { padding: 7px 12px 7px 14px; width: 100%; box-sizing: border-box; }
+      .brand-pill { display: none !important; }
+      .nav-links { display: none !important; }
+      .siteheader .btn-pill-lavender { display: none !important; }
+      .mobile-toggle { display: inline-flex !important; }
+      .btn-lang-pill { padding: 6px 10px; font-size: 0.8rem; }
+      .content-panel { padding: 24px 16px; margin: 16px 0 40px 0; }
+      h1 { font-size: 1.85rem; }
+
+      /* Mobile Footer */
+      .site-footer {
+        padding: 32px 0 24px 0;
+      }
+      .site-footer .container {
+        padding: 0 16px;
+      }
+      .footer-top-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 20px;
+      }
+      .footer-links-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+      }
+      .footer-links-list li {
+        margin: 0;
+      }
+      .footer-links-list li a {
+        white-space: nowrap;
+        font-size: 0.86rem;
+        display: inline-block;
+      }
+      .footer-links-list li.footer-contact-item {
+        width: 100%;
+        margin-top: 4px;
+      }
+      .footer-links-list li.footer-contact-item a {
+        white-space: normal;
+        word-break: break-all;
+        color: var(--accent-lavender);
+      }
+      .footer-disclaimer-text {
+        font-size: 0.76rem;
+        line-height: 1.55;
+        padding-top: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-announcement">
+    <span data-i18n="topBarText">🧪 StomaCare em testes fechados na Google Play Store • 100% privacidade local • 10 idiomas</span>
+    <a href="/pt/#download" data-i18n="navDownload">Testes fechados →</a>
+  </div>
+
+  <!-- Floating Capsule Navbar (Exact Same as Main Page) -->
+  <div class="navbar-wrapper">
+    <header class="siteheader">
+      <a href="/pt/" class="brand">
+        <img src="/assets/icon.png" alt="StomaCare" class="brand-logo-img">
+        <span class="brand-text">StomaCare<span style="font-size: 0.6em; vertical-align: super; margin-left: 2px; color: var(--accent-lavender); font-weight: 700;">™</span></span>
+        <span class="brand-pill">v1.0</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links">
+        <li><a href="/pt/#features" class="nav-link" data-i18n="navFeatures">Recursos</a></li>
+        <li><a href="/pt/#medical-pass" class="nav-link" data-i18n="navPass">Passe de Emergência</a></li>
+        <li><a href="/pt/#sizing-ruler" class="nav-link" data-i18n="navRuler">Régua da Placa</a></li>
+        <li><a href="/pt/#nutrition" class="nav-link" data-i18n="navNutrition">IA Nutrição</a></li>
+        <li><a href="/pt/#toilets" class="nav-link" data-i18n="navToilets">Radar de Banheiros</a></li>
+        <li><a href="/pt/privacy/" class="nav-link active" data-i18n="navPrivacy">Privacidade</a></li>
+      </ul>
+
+      <!-- Action items -->
+      <div class="nav-right-actions">
+        <!-- Language Switcher Pill with SVG Flag -->
+        <div class="lang-wrapper">
+          <button id="langToggleBtn" class="btn-lang-pill" aria-label="Select Language">
+            <span id="currentLangFlag"></span>
+            <span id="currentLangLabel">EN</span>
+            <span style="font-size:0.7rem; opacity:0.7;">▾</span>
+          </button>
+          <div id="langDropdown" class="lang-menu-drop"></div>
+        </div>
+
+        <a href="/pt/#download" class="btn-pill-lavender" data-i18n="navDownload">Testes fechados →</a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button id="mobileMenuBtn" class="mobile-toggle" aria-label="Open Navigation">☰</button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Dark Backdrop Overlay for Mobile Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop" onclick="closeMobileMenu()"></div>
+
+  <!-- Mobile Drawer Menu with ALWAYS-VISIBLE Sticky Header Bar -->
+  <div id="mobileDrawer" class="mobile-drawer-menu">
+    <div class="drawer-header-bar">
+      <div class="drawer-header-left">
+        <img src="/assets/icon.png" alt="StomaCare" class="drawer-logo-img">
+        <span class="drawer-title">Navigation</span>
+      </div>
+      <button class="drawer-close-btn" onclick="closeMobileMenu()" aria-label="Close navigation">
+        <span>✕</span> <span>Close</span>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <a href="/pt/#features" class="mob-link" data-i18n="navFeatures" onclick="closeMobileMenu()">Recursos</a>
+      <a href="/pt/#medical-pass" class="mob-link" data-i18n="navPass" onclick="closeMobileMenu()">Passe de Emergência</a>
+      <a href="/pt/#sizing-ruler" class="mob-link" data-i18n="navRuler" onclick="closeMobileMenu()">Régua da Placa</a>
+      <a href="/pt/#nutrition" class="mob-link" data-i18n="navNutrition" onclick="closeMobileMenu()">IA Nutrição</a>
+      <a href="/pt/#toilets" class="mob-link" data-i18n="navToilets" onclick="closeMobileMenu()">Radar de Banheiros</a>
+      <a href="/pt/about/" class="mob-link" data-i18n="navAbout" onclick="closeMobileMenu()">Sobre e fontes</a>
+      <a href="/pt/privacy/" class="mob-link" data-i18n="navPrivacy" onclick="closeMobileMenu()">Privacidade</a>
+      <div style="margin-top: 14px;">
+        <span style="font-size:0.82rem; font-weight:700; color:var(--accent-lavender); text-transform:uppercase; letter-spacing:0.05em;">Languages:</span>
+        <div id="mobileLangGrid" style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px;"></div>
+      </div>
+      <a href="/pt/#download" class="btn-pill-lavender" onclick="closeMobileMenu()" style="margin-top:16px; justify-content:center; display:flex;" data-i18n="btnDownloadApk">🧪 Testes fechados na Google Play Store</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="content-panel">
+      <span class="badge-privacy" data-i18n="privacyBadge">Privacidade Médica Sem Servidores Externos</span>
+      <h1 data-i18n="privacyTitle">Política de Privacidade e Segurança de Dados</h1>
+      <div class="meta" data-i18n="privacyMeta">Data de vigência: Novembro de 2026 | Última atualização: 20 de Novembro de 2026</div>
+
+      <div class="callout">
+        <strong data-i18n="privacyCalloutStrong">Garantia Total de Privacidade:</strong> <span data-i18n="privacyCalloutText">O StomaCare foi arquitetado sob o modelo zero-knowledge. NÃO solicitamos contas de usuário, e-mails ou senhas. 100% dos seus dados de saúde residem exclusivamente no seu próprio aparelho físico.</span>
+      </div>
+
+      <h2 data-i18n="privacySec1Title">1. Declaração de Segurança no Google Play</h2>
+      <p data-i18n="privacySec1Intro">Em conformidade com os regulamentos da Google Play Store e leis internacionais de proteção de dados de saúde (LGPD, RGPD/GDPR e HIPAA):</p>
+      <ul>
+        <li data-i18n="privacySec1Li1"><strong>Dados Coletados:</strong> Nenhum. O StomaCare não coleta, não processa em servidores externos e não monetiza informações dos usuários.</li>
+        <li data-i18n="privacySec1Li2"><strong>Dados Compartilhados:</strong> Nenhum. Nenhuma informação de saúde ou identificador de dispositivo é repassado a terceiros ou empresas de publicidade.</li>
+        <li data-i18n="privacySec1Li3"><strong>Medidas de Segurança:</strong> Todas as informações inseridas (datas cirúrgicas, medições de placa, hidratação e alarmes) ficam isoladas no armazenamento local do dispositivo (LocalStorage e IndexedDB).</li>
+      </ul>
+
+      <h2 data-i18n="privacySec2Title">2. Informações Processadas Localmente</h2>
+      <p data-i18n="privacySec2Intro">Todas as informações abaixo são processadas <strong>estritamente no seu celular</strong> e nunca saem dele:</p>
+      <ul>
+        <li data-i18n="privacySec2Li1"><strong>Evolução Pós-Cirúrgica:</strong> Data da cirurgia, fase de recuperação e dias decorridos.</li>
+        <li data-i18n="privacySec2Li2"><strong>Dimensões da Placa:</strong> Medidas em milímetros, fotos para acompanhamento da pele e histórico de trocas.</li>
+        <li data-i18n="privacySec2Li3"><strong>Dados do Passe Médico:</strong> Nome do paciente, telefone de emergência e médico de referência registrados no cartão.</li>
+        <li data-i18n="privacySec2Li4"><strong>Consultas de Dieta:</strong> As buscas sobre alimentos são processadas na base local do aplicativo ou por conexão segura sem armazenar identificadores.</li>
+      </ul>
+
+      <h2 data-i18n="privacySec3Title">3. Permissões do Dispositivo e Finalidades</h2>
+      <p data-i18n="privacySec3Intro">O StomaCare solicita unicamente as permissões mínimas indispensáveis para o funcionamento clínico:</p>
+      <ul>
+        <li data-i18n="privacySec3Li1"><strong>Câmera / Armazenamento (Opcional):</strong> Necessária apenas se você desejar fotografar o estoma para avaliar a cicatrização da pele. As imagens permanecem no armazenamento isolado do celular.</li>
+        <li data-i18n="privacySec3Li2"><strong>Localização / GPS (Opcional):</strong> Utilizada exclusivamente no Radar de Banheiros para calcular distâncias até sanitários próximos pelo OpenStreetMap. As coordenadas não são salvas.</li>
+        <li data-i18n="privacySec3Li3"><strong>Notificações (Opcional):</strong> Usadas localmente para alertar sobre o horário de hidratação e substituição da bolsa.</li>
+      </ul>
+
+      <h2 data-i18n="privacySec4Title">4. Rastreadores e Anúncios de Terceiros</h2>
+      <p data-i18n="privacySec4Body">O StomaCare não contém <strong>nenhum SDK de anúncios</strong>, nenhum rastreador comercial e nenhum pixel de marketing. Nosso site utiliza a ferramenta Plausible Analytics para contabilizar visitas agregadas sem cookies e sem registrar endereços IP.</p>
+
+      <h2 data-i18n="privacySec5Title">5. Isenção de Responsabilidade Médica</h2>
+      <p data-i18n="privacySec5Body">O StomaCare foi criado para apoiar pacientes que enfrentam ansiedade após a cirurgia de estomia e auxiliar no autocuidado diário. Não se trata de dispositivo diagnóstico e não substitui o apoio ou atendimento médico profissional. Em caso de dor intensa, sangramento persistente, ausência de efluente ou febre, procure atendimento médico de urgência imediatamente.</p>
+
+      <h2 data-i18n="privacySec6Title">6. Marcas Registradas e Isenção de Não Afiliação</h2>
+      <p data-i18n="privacySec6Body">O StomaCare é um aplicativo móvel e site independente. Não é afiliado, patrocinado ou endossado por Coloplast A/S, ConvaTec, Hollister Inc. ou B. Braun. Todos os nomes de produtos, marcas comerciais e marcas registradas mencionadas são de propriedade de seus respectivos titulares e são utilizados estritamente para referência e educação de pacientes.</p>
+
+      <h2 data-i18n="privacySec7Title">7. Contato</h2>
+      <p data-i18n="privacySec7Intro">Se tiver dúvidas sobre nossa política de privacidade ou sobre o funcionamento do aplicativo:</p>
+      <p>
+        <strong data-i18n="privacySec7Team">Equipe de Desenvolvimento StomaCare</strong><br>
+        Email: <a href="mailto:support@stomacare.app" style="color:var(--accent-lavender);">support@stomacare.app</a><br>
+        Website: <a href="https://stomacare.app" style="color:var(--accent-lavender);">https://stomacare.app</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-row">
+        <div class="brand">
+          <img src="/assets/icon.webp" alt="StomaCare" class="brand-logo-img" style="width: 28px; height: 28px;" onerror="this.src='/assets/icon.png'">
+          <span class="brand-text" style="font-size: 1.1rem;">StomaCare<span style="font-size: 0.6em; vertical-align: super; margin-left: 2px; color: var(--accent-lavender); font-weight: 700;">™</span></span>
+        </div>
+
+        <ul class="footer-links-list">
+          <li><a href="/pt/#features" data-i18n="navFeatures">Recursos</a></li>
+          <li><a href="/pt/#medical-pass" data-i18n="navPass">Passe de Emergência</a></li>
+          <li><a href="/pt/about/" data-i18n="navAbout">Sobre e fontes</a></li>
+          <li><a href="/pt/privacy/" data-i18n="navPrivacy">Privacidade</a></li>
+          <li class="footer-contact-item"><a href="mailto:support@stomacare.app" data-i18n="footerContact">Contato: support@stomacare.app</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-disclaimer-text">
+        <p data-i18n="footerDisclaimer">Aviso médico: O StomaCare foi criado para apoiar os pacientes com a ansiedade após a cirurgia e facilitar o autocuidado diário. Não substitui o apoio médico profissional, orientações médicas nem consultas com profissionais estomaterapeutas.</p>
+        <p style="margin-top: 8px; font-size: 0.78rem; opacity: 0.9;" data-i18n="footerNonAffiliation">O StomaCare é um aplicativo móvel e site independente. Não é afiliado, patrocinado ou endossado por Coloplast A/S, ConvaTec, Hollister Inc. ou B. Braun.</p>
+        <p style="margin-top: 10px;" data-i18n="footerCopy">&copy; 2026 StomaCare. Todos os direitos reservados. stomacare.app</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/web_i18n.js"></script>
+  <script>
+    (function() {
+      const i18n = window.WEB_I18N;
+      if (!i18n) return;
+
+      
+      const FLAG_SVGS = {
+        en: '<svg class="flag-icon" viewBox="0 0 60 30" width="20" height="14" style="border-radius:2px; display:inline-block; vertical-align:middle; flex-shrink:0; box-shadow:0 1px 3px rgba(0,0,0,0.4);"><clipPath id="s_"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="t_"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#s_)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#t_)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>',
+        pl: '<svg class="flag-icon" viewBox="0 0 20 14" width="20" height="14" style="border-radius:2px; display:inline-block; vertical-align:middle; flex-shrink:0; box-shadow:0 1px 3px rgba(0,0,0,0.4);"><rect width="20" height="7" fill="#ffffff"/><rect y="7" width="20" height="7" fill="#dc143c"/><rect width="20" height="14" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/></svg>',
+        de: '<svg class="flag-icon" viewBox="0 0 20 14" width="20" height="14" style="border-radius:2px; display:inline-block; vertical-align:middle; flex-shrink:0; box-shadow:0 1px 3px rgba(0,0,0,0.4);"><rect width="20" height="4.66" fill="#000000"/><rect y="4.66" width="20" height="4.66" fill="#dd0000"/><rect y="9.33" width="20" height="4.66" fill="#ffce00"/></svg>',
+        fr: '<svg class="flag-icon" viewBox="0 0 21 14" width="20" height="14" style="border-radius:2px; display:inline-block; vertical-align:middle; flex-shrink:0; box-shadow:0 1px 3px rgba(0,0,0,0.4);"><rect width="7" height="14" fill="#002395"/><rect x="7" width="7" height="14" fill="#ffffff"/><rect x="14" width="7" height="14" fill="#ed2939"/></svg>',
+        es: '<svg class="flag-icon" viewBox="0 0 20 14" width="20" height="14" style="border-radius:2px; display:inline-block; vertical-align:middle; flex-shrink:0; box-shadow:0 1px 3px rgba(0,0,0,0.4);"><rect width="20" height="3.5" fill="#aa151b"/><rect y="3.5" width="20" height="7" fill="#f1bf00"/><rect y="10.5" width="20" height="3.5" fill="#aa151b"/></svg>',
+        it: '<svg class="flag-icon" viewBox="0 0 21 14" width="20" height="14" style="border-radius:2px; display:inline-block; vertical-align:middle; flex-shrink:0; box-shadow:0 1px 3px rgba(0,0,0,0.4);"><rect width="7" height="14" fill="#009246"/><rect x="7" width="7" height="14" fill="#ffffff"/><rect x="14" width="7" height="14" fill="#ce2b37"/></svg>',
+        uk: '<svg class="flag-icon" viewBox="0 0 20 14" width="20" height="14" style="border-radius:2px; display:inline-block; vertical-align:middle; flex-shrink:0; box-shadow:0 1px 3px rgba(0,0,0,0.4);"><rect width="20" height="7" fill="#0057b7"/><rect y="7" width="20" height="7" fill="#ffd700"/></svg>',
+        ru: '<svg class="flag-icon" viewBox="0 0 20 14" width="20" height="14" style="border-radius:2px; display:inline-block; vertical-align:middle; flex-shrink:0; box-shadow:0 1px 3px rgba(0,0,0,0.4);"><rect width="20" height="4.66" fill="#ffffff"/><rect y="4.66" width="20" height="4.66" fill="#0039a6"/><rect y="9.33" width="20" height="4.66" fill="#d52b1e"/><rect width="20" height="14" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/></svg>',
+        be: '<svg class="flag-icon" viewBox="0 0 20 14" width="20" height="14" style="border-radius:2px; display:inline-block; vertical-align:middle; flex-shrink:0; box-shadow:0 1px 3px rgba(0,0,0,0.4);"><rect width="20" height="9.33" fill="#c8313e"/><rect y="9.33" width="20" height="4.66" fill="#439547"/><rect width="4" height="14" fill="#ffffff"/><path d="M2,1 L3,2.5 L2,4 L1,2.5 Z M2,5 L3,6.5 L2,8 L1,6.5 Z M2,9 L3,10.5 L2,12 L1,10.5 Z" fill="#c8313e"/></svg>',
+        pt: '<svg class="flag-icon" viewBox="0 0 20 14" width="20" height="14" style="border-radius:2px; display:inline-block; vertical-align:middle; flex-shrink:0; box-shadow:0 1px 3px rgba(0,0,0,0.4);"><rect width="8" height="14" fill="#006600"/><rect x="8" width="12" height="14" fill="#ff0000"/><circle cx="8" cy="7" r="3" fill="#ffcc00"/><circle cx="8" cy="7" r="2" fill="#ffffff" stroke="#003399" stroke-width="0.5"/></svg>'
+      };
+      function getFlagHtml(code) {
+        return FLAG_SVGS[code] || '<span style="font-size:1.1rem;">🌐</span>';
+      }
+
+
+      const langToggleBtn = document.getElementById('langToggleBtn');
+      const langDropdown = document.getElementById('langDropdown');
+      const currentLangFlag = document.getElementById('currentLangFlag');
+      const currentLangLabel = document.getElementById('currentLangLabel');
+      const mobileLangGrid = document.getElementById('mobileLangGrid');
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const drawerBackdrop = document.getElementById('drawerBackdrop');
+
+      const pathLangMatch = window.location.pathname.match(/^\/(pl|de|fr|es|it|uk|ru|be|pt)(?:\/|$)/);
+      const urlLang = pathLangMatch ? pathLangMatch[1] : null;
+      const savedLang = localStorage.getItem('stoma_web_lang');
+      const browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+      let activeLang = urlLang || document.documentElement.getAttribute('data-page-lang') || savedLang || (i18n.translations[browserLang] ? browserLang : 'en');
+
+      function switchLanguage(langCode) {
+        if (!i18n.translations[langCode]) langCode = 'en';
+        localStorage.setItem('stoma_web_lang', langCode);
+        if (window.location.protocol !== 'file:') {
+          const targetUrl = langCode === 'en' ? '/privacy/' : '/' + langCode + '/privacy/';
+          const curr = window.location.pathname.replace(/index\.html$/, '');
+          if (curr !== targetUrl) {
+            window.location.href = targetUrl;
+            return;
+          }
+        }
+        setLanguage(langCode);
+      }
+
+      function buildLangMenus() {
+        langDropdown.innerHTML = '';
+        mobileLangGrid.innerHTML = '';
+
+        i18n.languages.forEach(l => {
+          const opt = document.createElement('button');
+          opt.className = 'lang-item-btn' + (l.code === activeLang ? ' active' : '');
+          opt.innerHTML = getFlagHtml(l.code) + '<span style="font-weight:500;">' + l.native + '</span>';
+          opt.onclick = () => switchLanguage(l.code);
+          langDropdown.appendChild(opt);
+
+          const mOpt = document.createElement('button');
+          mOpt.className = 'lang-item-btn' + (l.code === activeLang ? ' active' : '');
+          mOpt.style.border = '1px solid var(--border-hairline)';
+          mOpt.style.display = 'flex';
+          mOpt.style.alignItems = 'center';
+          mOpt.style.gap = '8px';
+          mOpt.style.padding = '8px 10px';
+          mOpt.style.borderRadius = '10px';
+          mOpt.innerHTML = getFlagHtml(l.code) + '<span style="font-weight:500; font-size:0.86rem;">' + l.native + '</span>';
+          mOpt.onclick = () => {
+            switchLanguage(l.code);
+            closeMobileMenu();
+          };
+          mobileLangGrid.appendChild(mOpt);
+        });
+      }
+
+      function setLanguage(langCode) {
+        if (!i18n.translations[langCode]) langCode = 'en';
+        activeLang = langCode;
+        localStorage.setItem('stoma_web_lang', langCode);
+        document.documentElement.lang = langCode;
+
+        const langMeta = i18n.languages.find(l => l.code === langCode) || i18n.languages[0];
+        currentLangFlag.innerHTML = getFlagHtml(langCode);
+        currentLangLabel.textContent = langMeta.code.toUpperCase();
+
+        const dict = i18n.translations[langCode];
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) {
+            el.innerHTML = dict[key];
+          }
+        });
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+          const key = el.getAttribute('data-i18n-placeholder');
+          if (dict[key]) {
+            el.placeholder = dict[key];
+          }
+        });
+
+        buildLangMenus();
+        langDropdown.classList.remove('active');
+      }
+
+      langToggleBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        langDropdown.classList.toggle('active');
+      });
+
+      document.addEventListener('click', () => {
+        langDropdown.classList.remove('active');
+      });
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = mobileDrawer.classList.contains('open');
+        if (isOpen) {
+          closeMobileMenu();
+        } else {
+          openMobileMenu();
+        }
+      });
+
+      window.openMobileMenu = function() {
+        mobileDrawer.classList.add('open');
+        drawerBackdrop.classList.add('active');
+        mobileMenuBtn.textContent = '✕';
+      };
+
+      window.closeMobileMenu = function() {
+        mobileDrawer.classList.remove('open');
+        drawerBackdrop.classList.remove('active');
+        mobileMenuBtn.textContent = '☰';
+      };
+
+      buildLangMenus();
+      setLanguage(activeLang);
+    })();
+  </script>
+</body>
+</html>
