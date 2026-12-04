@@ -335,7 +335,7 @@
       inset: 0;
       background: rgba(0, 0, 0, 0.7);
       backdrop-filter: blur(6px);
-      z-index: 1000;
+      z-index: 10050;
     }
     .drawer-backdrop.active {
       display: block;
@@ -350,7 +350,7 @@
       background: rgba(13, 13, 33, 0.98);
       border: 1px solid var(--border-hairline);
       border-radius: 24px;
-      z-index: 1001;
+      z-index: 10051;
       backdrop-filter: blur(32px);
       box-shadow: 0 25px 70px rgba(0, 0, 0, 0.95);
       flex-direction: column;
@@ -358,6 +358,13 @@
     }
     .mobile-drawer-menu.open {
       display: flex;
+    }
+    body.mobile-menu-open {
+      overflow: hidden;
+    }
+    body.mobile-menu-open .navbar-wrapper,
+    body.mobile-menu-open .btn-whats-new-sticky {
+      display: none !important;
     }
     .drawer-header-bar {
       display: flex;
@@ -904,11 +911,13 @@
 
       window.openMobileMenu = function() {
         mobileDrawer.classList.add('open');
+        document.body.classList.add('mobile-menu-open');
         drawerBackdrop.classList.add('active');
         mobileMenuBtn.textContent = '✕';
       };
       window.closeMobileMenu = function() {
         mobileDrawer.classList.remove('open');
+        document.body.classList.remove('mobile-menu-open');
         drawerBackdrop.classList.remove('active');
         mobileMenuBtn.textContent = '☰';
       };

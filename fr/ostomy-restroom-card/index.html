@@ -351,7 +351,7 @@
       inset: 0;
       background: rgba(0, 0, 0, 0.7);
       backdrop-filter: blur(6px);
-      z-index: 1000;
+      z-index: 10050;
     }
     .drawer-backdrop.active {
       display: block;
@@ -366,7 +366,7 @@
       background: rgba(13, 13, 33, 0.98);
       border: 1px solid var(--border-hairline);
       border-radius: 24px;
-      z-index: 1001;
+      z-index: 10051;
       backdrop-filter: blur(32px);
       box-shadow: 0 25px 70px rgba(0, 0, 0, 0.95);
       flex-direction: column;
@@ -374,6 +374,13 @@
     }
     .mobile-drawer-menu.open {
       display: flex;
+    }
+    body.mobile-menu-open {
+      overflow: hidden;
+    }
+    body.mobile-menu-open .navbar-wrapper,
+    body.mobile-menu-open .btn-whats-new-sticky {
+      display: none !important;
     }
     .drawer-header-bar {
       display: flex;
@@ -705,6 +712,14 @@
       margin-bottom: 20px;
       color: #dbeafe;
     }
+    .cta-box .btn-pill-lavender {
+      white-space: normal;
+      text-align: center;
+      justify-content: center;
+      max-width: 100%;
+      line-height: 1.35;
+      box-sizing: border-box;
+    }
     .related-guides {
       display: flex;
       flex-wrap: wrap;
@@ -740,6 +755,8 @@
     }
     @media (max-width: 768px) {
       .guide-grid { grid-template-columns: 1fr; }
+      .cta-box { padding: 22px 16px; }
+      .cta-box .btn-pill-lavender { width: 100%; padding: 12px 16px !important; font-size: 0.9rem !important; }
     }
   </style>
 </head>
@@ -855,7 +872,7 @@
       <h2 data-i18n="gCardSec3Title">3. Pourquoi la carte numérique StomaCare est si pratique</h2>
       <p data-i18n="gCardSec3Intro">La carte d'urgence intégrée à StomaCare a été pensée pour les moments de stress hors de chez vous :</p>
       <ul>
-        <li data-i18n="gCardSec3Li1"><strong>10 langues hors ligne :</strong> Basculez instantanément entre français, anglais, espagnol, allemand, polonais, ukrainien, italien, japonais, chinois et hindi.</li>
+        <li data-i18n="gCardSec3Li1"><strong>10 langues hors ligne :</strong> Basculez instantanément entre français, anglais, polonais, allemand, espagnol, italien, ukrainien, russe, biélorusse et portugais.</li>
         <li data-i18n="gCardSec3Li2"><strong>Plein écran à fort contraste en un geste :</strong> Sans défilement, texte lisible et formulation médicale respectueuse.</li>
         <li data-i18n="gCardSec3Li3"><strong>Informations personnelles optionnelles (100 % locales) :</strong> Ajoutez si besoin votre nom ou un contact d'urgence — rien ne quitte votre téléphone.</li>
         <li data-i18n="gCardSec3Li4"><strong>Associée au Radar Toilettes :</strong> Localisez les sanitaires publics accessibles avec lavabo via OpenStreetMap.</li>
@@ -1012,11 +1029,13 @@
       });
       window.openMobileMenu = function() {
         mobileDrawer.classList.add('open');
+        document.body.classList.add('mobile-menu-open');
         drawerBackdrop.classList.add('active');
         mobileMenuBtn.textContent = '✕';
       };
       window.closeMobileMenu = function() {
         mobileDrawer.classList.remove('open');
+        document.body.classList.remove('mobile-menu-open');
         drawerBackdrop.classList.remove('active');
         mobileMenuBtn.textContent = '☰';
       };

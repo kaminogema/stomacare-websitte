@@ -707,7 +707,7 @@
       inset: 0;
       background: rgba(0, 0, 0, 0.7);
       backdrop-filter: blur(6px);
-      z-index: 1000;
+      z-index: 10050;
     }
     .drawer-backdrop.active {
       display: block;
@@ -722,7 +722,7 @@
       background: rgba(13, 13, 33, 0.98);
       border: 1px solid var(--border-hairline);
       border-radius: 24px;
-      z-index: 1001;
+      z-index: 10051;
       backdrop-filter: blur(32px);
       box-shadow: 0 25px 70px rgba(0, 0, 0, 0.95);
       flex-direction: column;
@@ -730,6 +730,13 @@
     }
     .mobile-drawer-menu.open {
       display: flex;
+    }
+    body.mobile-menu-open {
+      overflow: hidden;
+    }
+    body.mobile-menu-open .navbar-wrapper,
+    body.mobile-menu-open .btn-whats-new-sticky {
+      display: none !important;
     }
     .drawer-header-bar {
       display: flex;
@@ -830,6 +837,10 @@
     .badge-dot {
       width: 7px;
       height: 7px;
+      min-width: 7px;
+      min-height: 7px;
+      flex-shrink: 0;
+      aspect-ratio: 1 / 1;
       background: var(--accent-lavender);
       border-radius: 50%;
       box-shadow: 0 0 8px var(--accent-lavender);
@@ -2471,7 +2482,7 @@
         <div class="spotlight-text-col">
           <span class="spotlight-badge" style="background:rgba(244,63,94,0.12); color:#fda4af; border:1px solid rgba(244,63,94,0.3);" data-i18n="spot1Badge">Rechtlicher WC-Zugang</span>
           <h2 class="spotlight-h2" data-i18n="spot1Heading">Kostenloser Stoma-Toilettenpass & Notfall-WC-Karte (10 Sprachen)</h2>
-          <p class="spotlight-p" data-i18n="spot1Desc">Keine unangenehmen Diskussionen vor verschlossenen Mitarbeitertoiletten in Cafés oder Geschäften. Zeige deinen diskreten medizinischen Toilettenpass (angelehnt an Ally's Law / WC-Notfallkarte) komplett offline in 10 Sprachen — darunter Deutsch, Englisch, Spanisch, Französisch, Polnisch und Italienisch.</p>
+          <p class="spotlight-p" data-i18n="spot1Desc">Keine unangenehmen Diskussionen vor verschlossenen Mitarbeitertoiletten in Cafés oder Geschäften. Zeige deinen diskreten medizinischen Toilettenpass (angelehnt an Ally's Law / WC-Notfallkarte) komplett offline in 10 Sprachen: Deutsch, Englisch, Polnisch, Französisch, Spanisch, Italienisch, Ukrainisch, Russisch, Belarussisch und Portugiesisch.</p>
           <ul class="spotlight-checklist">
             <li><span class="check-bullet">✓</span> <span data-i18n="spot1Check1">1-Klick-Vollbildmodus mit maximalem Kontrast</span></li>
             <li><span class="check-bullet">✓</span> <span data-i18n="spot1Check2">Enthält Patientenname, Stomaart, Notfallkontakt und behandelnden Arzt</span></li>
@@ -3173,12 +3184,14 @@
 
       window.openMobileMenu = function() {
         mobileDrawer.classList.add('open');
+        document.body.classList.add('mobile-menu-open');
         drawerBackdrop.classList.add('active');
         mobileMenuBtn.textContent = '✕';
       };
 
       window.closeMobileMenu = function() {
         mobileDrawer.classList.remove('open');
+        document.body.classList.remove('mobile-menu-open');
         drawerBackdrop.classList.remove('active');
         mobileMenuBtn.textContent = '☰';
       };
