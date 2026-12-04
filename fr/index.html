@@ -150,7 +150,7 @@
             "name": "StomaCare sera-t-il disponible sur PC ou iPhone ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "StomaCare est un projet de startup indépendant développé par une petite équipe composée d'un seul développeur. Pour le moment, tous les efforts sont consacrés à la finalisation et au lancement de l'application sur le Google Play Store. À l'avenir, nous prévoyons de lancer un programme de soutien communautaire pour collecter des fonds afin de porter l'application sur l'Apple App Store pour iOS et de proposer une version PC."
+              "text": "StomaCare est un projet indépendant développé par une seule personne. La priorité actuelle est la publication sur Google Play Store (Android). Vous pouvez contribuer à financer la licence Apple Developer et la version iOS via notre objectif communautaire sur Ko-fi ci-dessus !"
             }
           },
           {
@@ -1983,6 +1983,234 @@
       margin: 0;
     }
 
+    /* Compact Hero Ko-fi Progress Strip */
+    .hero-kofi-strip {
+      max-width: 680px;
+      margin: 0 auto 24px auto;
+      padding: 13px 16px 13px 20px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(111, 112, 233, 0.14), rgba(18, 18, 38, 0.85));
+      border: 1px solid rgba(193, 194, 250, 0.28);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35), 0 0 24px rgba(111, 112, 233, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      text-align: left;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .hero-kofi-left {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    .hero-kofi-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 7px;
+      flex-wrap: wrap;
+    }
+    .hero-kofi-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-light);
+    }
+    .hero-kofi-nums {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .hero-kofi-nums strong {
+      color: #ffffff;
+    }
+    .hero-kofi-strip .kofi-bar-track {
+      height: 8px;
+    }
+    .hero-kofi-sub {
+      margin-top: 6px;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .hero-kofi-sub strong {
+      color: var(--text-light);
+    }
+    .hero-kofi-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #c1c2fa 0%, #9ea0f7 100%);
+      color: #0b0b1d;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px rgba(193, 194, 250, 0.28);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+    }
+    .hero-kofi-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 22px rgba(193, 194, 250, 0.42);
+      filter: brightness(1.04);
+    }
+    @media (max-width: 640px) {
+      .hero-kofi-strip {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 14px 16px;
+        gap: 12px;
+      }
+      .hero-kofi-btn {
+        width: 100%;
+        padding: 11px 16px;
+      }
+    }
+
+    /* Community iOS Support Goal Card (Ko-fi Live Progress) */
+    .support-goal-wrap {
+      padding: 0 0 64px 0;
+      position: relative;
+      z-index: 2;
+    }
+    .support-goal-card {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 36px;
+      border-radius: 28px;
+      background: linear-gradient(145deg, rgba(111, 112, 233, 0.14), rgba(18, 18, 38, 0.92));
+      border: 1px solid rgba(193, 194, 250, 0.28);
+      box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.65), 0 0 40px rgba(111, 112, 233, 0.12);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .support-goal-h2 {
+      font-size: clamp(1.5rem, 3vw, 2.05rem);
+      font-weight: 800;
+      color: #ffffff;
+      margin: 12px 0 10px 0;
+      letter-spacing: -0.02em;
+    }
+    .support-goal-desc {
+      max-width: 660px;
+      font-size: 0.96rem;
+      line-height: 1.65;
+      color: #cbd5e1;
+      margin-bottom: 24px;
+    }
+    .kofi-progress-box {
+      width: 100%;
+      max-width: 600px;
+      background: rgba(11, 11, 29, 0.72);
+      border: 1px solid rgba(193, 194, 250, 0.22);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 22px;
+      text-align: left;
+    }
+    .kofi-progress-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+      color: #ffffff;
+    }
+    .kofi-pct-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: rgba(193, 194, 250, 0.18);
+      border: 1px solid rgba(193, 194, 250, 0.35);
+      color: var(--accent-lavender);
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+    .kofi-bar-track {
+      width: 100%;
+      height: 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .kofi-bar-fill {
+      height: 100%;
+      width: 0%;
+      min-width: 0;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #6f70e9 0%, #c1c2fa 100%);
+      box-shadow: 0 0 16px rgba(193, 194, 250, 0.55);
+      transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .kofi-progress-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .kofi-progress-bottom strong {
+      color: var(--text-light);
+    }
+    .btn-kofi-support {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 28px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #c1c2fa 0%, #9ea0f7 100%);
+      color: #0b0b1d;
+      font-size: 0.96rem;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(193, 194, 250, 0.32);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    .btn-kofi-support:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(193, 194, 250, 0.45);
+      filter: brightness(1.04);
+    }
+    .support-note {
+      max-width: 580px;
+      margin: 14px 0 0 0;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    @media (max-width: 768px) {
+      .support-goal-card {
+        padding: 26px 18px;
+        border-radius: 22px;
+      }
+      .kofi-progress-box {
+        padding: 14px 14px;
+      }
+      .btn-kofi-support {
+        width: 100%;
+        padding: 13px 20px;
+      }
+    }
+
     /* Responsive Media Queries */
     @media (max-width: 1240px) {
       .nav-links { display: none !important; }
@@ -2313,9 +2541,30 @@
       </div>
 
       <!-- Hero Action Buttons -->
-      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 24px;">
+      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 22px;">
         <a href="#download" class="btn-hero-primary" data-i18n="btnDownloadFree"><span>Test fermé sur Google Play</span> <span>→</span></a>
         <a href="#features" class="btn-hero-secondary" data-i18n="btnExploreFeatures"><span>Découvrir les Outils</span></a>
+      </div>
+
+      <!-- Compact Hero Ko-fi iOS Fundraising Strip -->
+      <div class="hero-kofi-strip">
+        <div class="hero-kofi-left">
+          <div class="hero-kofi-head">
+            <span class="hero-kofi-label" data-i18n="heroKofiTitle">💜 Objectif : app iOS</span>
+            <span class="hero-kofi-nums">
+              <span><strong data-kofi-raised>€0</strong> / <span data-kofi-target>€200</span></span>
+              <span class="kofi-pct-badge" style="padding:2px 8px; font-size:0.75rem;" data-kofi-percent>0%</span>
+            </span>
+          </div>
+          <div class="kofi-bar-track" role="progressbar" data-kofi-role aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="StomaCare iOS goal progress">
+            <div class="kofi-bar-fill" data-kofi-fill style="width: 0%;"></div>
+          </div>
+          <div class="hero-kofi-sub">
+            <span><span data-i18n="supportTipsPrefix">Dons enregistrés :</span> <strong data-kofi-tips>0</strong></span>
+            <a href="#support" style="color:var(--accent-lavender); text-decoration:none; font-weight:600;" data-i18n="heroKofiDetails">Détails ↓</a>
+          </div>
+        </div>
+        <a href="https://ko-fi.com/stomacareapp" target="_blank" rel="noopener noreferrer" class="hero-kofi-btn plausible-event-name=kofi-support" data-i18n="supportBtn">☕ Soutenir sur Ko-fi →</a>
       </div>
 
       <!-- Trust Bar -->
@@ -2865,6 +3114,37 @@
     </div>
   </section>
 
+  <!-- Community Support Goal Section (Ko-fi Live Progress) -->
+  <section id="support" class="support-goal-wrap">
+    <div class="container">
+      <div class="support-goal-card">
+        <span class="section-label-pill" data-i18n="supportBadge">💜 Objectif communautaire • App Store iOS</span>
+        <h2 class="support-goal-h2" data-i18n="supportHeading">Aidez à lancer StomaCare sur iOS (iPhone & iPad)</h2>
+        <p class="support-goal-desc" data-i18n="supportDesc">StomaCare est développé de manière indépendante, sans publicité et avec 100 % de confidentialité locale. Votre soutien volontaire finance la licence Apple Developer (99 €/an) et les outils macOS nécessaires pour publier sur l'App Store.</p>
+
+        <div class="kofi-progress-box">
+          <div class="kofi-progress-top">
+            <div>
+              <strong id="kofiRaisedText" data-kofi-raised>€0</strong>
+              <span style="color:var(--text-muted); font-weight:500;"> / <span id="kofiTargetText" data-kofi-target>€200</span></span>
+            </div>
+            <span id="kofiPercentBadge" class="kofi-pct-badge" data-kofi-percent>0%</span>
+          </div>
+          <div class="kofi-bar-track" role="progressbar" id="kofiProgressRole" data-kofi-role aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="StomaCare iOS goal progress">
+            <div id="kofiBarFill" class="kofi-bar-fill" data-kofi-fill style="width: 0%;"></div>
+          </div>
+          <div class="kofi-progress-bottom">
+            <span><span data-i18n="supportTipsPrefix">Dons enregistrés :</span> <strong id="kofiTipsCount" data-kofi-tips>0</strong></span>
+            <span data-i18n="supportGoalMeta">Objectif : 200 € • Licence Apple & version iOS</span>
+          </div>
+        </div>
+
+        <a href="https://ko-fi.com/stomacareapp" target="_blank" rel="noopener noreferrer" class="btn-kofi-support plausible-event-name=kofi-support" data-i18n="supportBtn">☕ Soutenir sur Ko-fi →</a>
+        <p class="support-note" data-i18n="supportNote">Soutien 100 % volontaire à un projet indépendant (non associatif). StomaCare reste gratuit et privé pour tous.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ Section -->
   <section id="faq" class="faq-section">
     <div class="container">
@@ -2915,7 +3195,7 @@
             <span class="faq-icon-toggle">+</span>
           </button>
           <div class="faq-answer-panel" style="display: none;">
-            <p data-i18n="faqA4">StomaCare est un projet de startup indépendant développé par une petite équipe composée d'un seul développeur. Pour le moment, tous les efforts sont consacrés à la finalisation et au lancement de l'application sur le Google Play Store. À l'avenir, nous prévoyons de lancer un programme de soutien communautaire pour collecter des fonds afin de porter l'application sur l'Apple App Store pour iOS et de proposer une version PC.</p>
+            <p data-i18n="faqA4">StomaCare est un projet indépendant développé par une seule personne. La priorité actuelle est la publication sur Google Play Store (Android). Vous pouvez contribuer à financer la licence Apple Developer et la version iOS via notre <a href="https://ko-fi.com/stomacareapp" target="_blank" rel="noopener noreferrer" style="color:var(--accent-lavender); text-decoration:underline;">objectif communautaire sur Ko-fi</a> ci-dessus !</p>
           </div>
         </div>
 
@@ -2978,6 +3258,7 @@
 
         <ul class="footer-links-list">
           <li><a href="#features" data-i18n="navFeatures">Fonctionnalités</a></li>
+          <li><a href="#support" data-i18n="navSupport">Soutenir iOS 💜</a></li>
           <li><a href="/fr/ostomy-food-list/" data-i18n="navGuideFood">Aliments & Stomie</a></li>
           <li><a href="/fr/stoma-measuring-guide/" data-i18n="navGuideSizing">Mesurer sa stomie</a></li>
           <li><a href="/fr/ostomy-restroom-card/" data-i18n="navGuideCard">Carte urgence toilettes</a></li>
@@ -3192,6 +3473,31 @@
           submitBtn.innerHTML = originalLabel;
         }
       };
+
+      async function loadKofiGoal() {
+        try {
+          const res = await fetch('https://stomacare-ai.kseniiakopetska.workers.dev/kofi-goal', { cache: 'no-store' });
+          if (!res.ok) return;
+          const data = await res.json();
+          if (!data || !data.ok) return;
+          const symbol = data.currency === 'USD' ? '$' : data.currency === 'GBP' ? '£' : '€';
+          const fmt = (n) => Number.isInteger(n) ? `${symbol}${n}` : `${symbol}${n.toFixed(2)}`;
+          const pct = Math.max(0, Math.min(100, Number(data.percent) || 0));
+          const pctText = Number.isInteger(pct) ? `${pct}%` : `${pct.toFixed(1)}%`;
+
+          const raisedStr = fmt(Number(data.raised) || 0);
+          const targetStr = fmt(Number(data.target) || 200);
+          const tipsStr = String(data.tipsCount || 0);
+
+          document.querySelectorAll('[data-kofi-raised]').forEach(el => { el.textContent = raisedStr; });
+          document.querySelectorAll('[data-kofi-target]').forEach(el => { el.textContent = targetStr; });
+          document.querySelectorAll('[data-kofi-percent]').forEach(el => { el.textContent = pctText; });
+          document.querySelectorAll('[data-kofi-fill]').forEach(el => { el.style.width = `${pct}%`; });
+          document.querySelectorAll('[data-kofi-role]').forEach(el => { el.setAttribute('aria-valuenow', String(Math.round(pct))); });
+          document.querySelectorAll('[data-kofi-tips]').forEach(el => { el.textContent = tipsStr; });
+        } catch (_) {}
+      }
+      loadKofiGoal();
 
       function setLanguage(langCode) {
         if (!i18n.translations[langCode]) langCode = 'en';
