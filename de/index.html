@@ -1252,6 +1252,11 @@
     }
     .section-label-pill {
       display: inline-block;
+      max-width: 100%;
+      white-space: normal;
+      text-align: center;
+      line-height: 1.4;
+      overflow-wrap: break-word;
       text-transform: uppercase;
       font-size: 0.72rem;
       font-weight: 700;
@@ -1525,6 +1530,10 @@
       padding: 80px 0;
     }
     .prefooter-card {
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      overflow: hidden;
       background: var(--bg-contrast-light);
       border-radius: 36px;
       padding: 64px 40px;
@@ -1537,22 +1546,33 @@
       color: var(--text-dark);
     }
     .prefooter-left-col {
+      width: 100%;
       max-width: 680px;
+      min-width: 0;
       margin: 0 auto;
+      box-sizing: border-box;
     }
     .prefooter-h2 {
+      width: 100%;
+      max-width: 100%;
       font-size: 2.85rem;
       font-weight: 800;
-      line-height: 1.1;
+      line-height: 1.12;
       letter-spacing: -0.03em;
       color: var(--text-dark);
       margin-bottom: 16px;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
     }
     .prefooter-p {
+      width: 100%;
+      max-width: 100%;
       color: var(--text-dark-muted);
       font-size: 1.1rem;
       line-height: 1.6;
       margin-bottom: 28px;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
     }
     .btn-prefooter-dark {
       background: var(--text-dark);
@@ -1564,7 +1584,10 @@
       text-decoration: none;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 10px;
+      max-width: 100%;
+      box-sizing: border-box;
       transition: all 0.25s ease;
       box-shadow: 0 10px 25px rgba(11, 11, 29, 0.3);
     }
@@ -1576,17 +1599,23 @@
 
     /* Closed Testing & Launch Waitlist Form */
     .waitlist-form {
+      position: relative;
       display: flex;
       align-items: stretch;
       justify-content: center;
       gap: 10px;
       width: 100%;
       max-width: 540px;
+      min-width: 0;
       margin: 6px auto 12px auto;
+      box-sizing: border-box;
     }
     .waitlist-input {
-      flex: 1;
+      flex: 1 1 auto;
+      width: 100%;
+      max-width: 100%;
       min-width: 0;
+      box-sizing: border-box;
       padding: 15px 20px;
       border-radius: var(--radius-pill);
       border: 1.5px solid rgba(11, 11, 29, 0.18);
@@ -1605,45 +1634,77 @@
       box-shadow: 0 0 0 4px rgba(59, 59, 195, 0.14);
     }
     .waitlist-submit {
+      flex: 0 0 auto;
       border: none;
       cursor: pointer;
       white-space: nowrap;
       font-family: inherit;
+      max-width: 100%;
+      box-sizing: border-box;
     }
     .waitlist-submit:disabled {
       opacity: 0.7;
       cursor: wait;
     }
     .waitlist-status {
+      width: 100%;
+      max-width: 100%;
       font-size: 0.9rem;
       font-weight: 600;
       min-height: 22px;
       margin: 4px 0 8px 0;
       line-height: 1.5;
+      overflow-wrap: break-word;
     }
     .waitlist-status.success { color: #047857; }
     .waitlist-status.info { color: #3b3bc3; }
     .waitlist-status.error { color: #be123c; }
     .waitlist-privacy-note {
+      width: 100%;
+      max-width: 100%;
       font-size: 0.8rem;
       color: var(--text-dark-muted);
       margin-bottom: 14px;
       line-height: 1.5;
+      overflow-wrap: break-word;
     }
     .waitlist-hp {
       position: absolute;
-      left: -9999px;
       width: 1px;
       height: 1px;
+      padding: 0;
+      margin: 0;
+      border: 0;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
       opacity: 0;
       pointer-events: none;
     }
     @media (max-width: 640px) {
       .waitlist-form {
         flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        max-width: 100%;
+        gap: 10px;
+      }
+      .waitlist-input {
+        flex: none;
+        width: 100%;
+        max-width: 100%;
+        padding: 14px 16px;
+        font-size: 0.9rem;
       }
       .waitlist-submit {
+        flex: none;
         width: 100%;
+        max-width: 100%;
+        padding: 14px 18px;
+        font-size: 0.95rem;
+        white-space: normal;
+        line-height: 1.3;
+        text-align: center;
         justify-content: center;
       }
     }
@@ -1872,11 +1933,16 @@
         font-size: 0.8rem;
       }
       
-      .hero-display-h1 { font-size: 2.2rem; }
+      .hero-display-h1 { font-size: clamp(1.9rem, 7.5vw, 2.2rem); overflow-wrap: break-word; }
       .hero-subheading { font-size: 1rem; }
-      .section-h2-large { font-size: 1.95rem; }
-      .spotlight-h2 { font-size: 1.75rem; }
-      .prefooter-h2 { font-size: 1.95rem; }
+      .section-h2-large { font-size: clamp(1.55rem, 6.2vw, 1.95rem); overflow-wrap: break-word; }
+      .spotlight-h2 { font-size: clamp(1.45rem, 5.8vw, 1.75rem); overflow-wrap: break-word; }
+      .prefooter-wrap { padding: 48px 0; }
+      .prefooter-wrap .container { padding: 0 14px; }
+      .prefooter-card { padding: 34px 18px; border-radius: 26px; }
+      .prefooter-card .section-label-pill { font-size: 0.66rem; letter-spacing: 0.06em; padding: 6px 12px; }
+      .prefooter-h2 { font-size: clamp(1.45rem, 6vw, 1.9rem); line-height: 1.18; }
+      .prefooter-p { font-size: 0.94rem; }
 
       /* Mobile Mockup Carousel */
       .showcase-container {
@@ -2639,7 +2705,7 @@
   <section id="download" class="prefooter-wrap">
     <div class="container">
       <div class="prefooter-card">
-        <div class="prefooter-left-col" style="max-width:680px; margin:0 auto; text-align:center; display:flex; flex-direction:column; align-items:center;">
+        <div class="prefooter-left-col" style="width:100%; max-width:680px; min-width:0; margin:0 auto; text-align:center; display:flex; flex-direction:column; align-items:center;">
           <span class="section-label-pill" style="color:var(--accent-indigo); background:rgba(59,59,195,0.1); border-color:rgba(59,59,195,0.25);" data-i18n="prefooterBadge">Google Play Store • Geschlossener Test</span>
           <h2 class="prefooter-h2" data-i18n="prefooterHeading">Derzeit in der geschlossenen Testphase im Google Play Store</h2>
           <p class="prefooter-p" style="margin-bottom:18px;" data-i18n="prefooterSub">StomaCare befindet sich derzeit in der geschlossenen Testphase im Google Play Store. Wir halten Sie auf dem Laufenden, sobald die App veröffentlicht wird — bleiben Sie dran!</p>
