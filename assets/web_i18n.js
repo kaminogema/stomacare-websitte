@@ -68,7 +68,7 @@ window.WEB_I18N = {
       "navDownload": "Closed Testing →",
       "whatsNewBtn": "✨ What's New?",
       "whatsNewModalTitle": "✨ What's New in StomaCare",
-      "whatsNewSub": "Latest enhancements & features in Version 1.0.13",
+      "whatsNewSub": "New Midnight Glassmorphic design & clinical upgrades in Version 1.0.14",
       "wnFeat1Title": "Interactive Gemini AI Nutrition",
       "wnFeat1Desc": "Ask in natural language about any food or composite meal. Live ingredient breakdown (safe vs risky) and clinical stage-aware guidance.",
       "wnFeat2Title": "Multi-Ostomy Support",
@@ -419,7 +419,15 @@ window.WEB_I18N = {
       "supportBtn": "☕ Support on Ko-fi →",
       "supportNote": "100% voluntary support for an independent solo developer (not a registered charity). StomaCare remains free and private for everyone.",
       "heroKofiTitle": "💜 iOS App Goal",
-      "heroKofiDetails": "Details ↓"
+      "heroKofiDetails": "Details ↓",
+      "wnFeatDesignTitle": "Midnight Glassmorphic Redesign & Vector Icons",
+      "wnFeatDesignDesc": "Refreshed calm dark-mode aesthetic with translucent glass cards, unified vector line icons across all 6 tabs, a streamlined Care dashboard, plus Light & Sepia themes.",
+      "wnFeatRulerTitle": "True-to-Scale 1:1 Stoma Ruler & Wafer Trace",
+      "wnFeatRulerDesc": "Auto-calibrated millimeter ruler with bank-card 1:1 verification, Round & Oval (W × H) sizing, and a full-screen touch-locked wafer tracing lightbox.",
+      "wnFeatPassTitle": "Country-Specific Restroom Access Pass",
+      "wnFeatPassDesc": "Authentic regional medical restroom cards across all 10 languages with staff-ready wording and official national card resources (Ally's Law, Can't Wait, ILCO, Pol-ilko & more).",
+      "wnFeatDiaryTitle": "Interactive Diary Calendar & Full 10-Language Polish",
+      "wnFeatDiaryDesc": "Browse and filter daily stool, skin, and pouch logs on an interactive calendar with highlighted activity days, plus complete 10-language coverage across every modal and prompt."
     },
     "pl": {
       "metaTitle": "StomaCare: Darmowa aplikacja dla stomików — Kolostomia i Ileostomia",
@@ -427,7 +435,7 @@ window.WEB_I18N = {
       "navDownload": "Zamknięte testy →",
       "whatsNewBtn": "✨ Co nowego?",
       "whatsNewModalTitle": "✨ Nowości w StomaCare",
-      "whatsNewSub": "Najnowsze ulepszenia i funkcje w wersji 1.0.13",
+      "whatsNewSub": "Nowy design Midnight Glassmorphic i ulepszenia w wersji 1.0.14",
       "wnFeat1Title": "Interaktywna Dieta Gemini AI",
       "wnFeat1Desc": "Pytaj o dowolne potrawy i dania. Analiza składników na bezpieczne i ryzykowne z uwzględnieniem etapu gojenia po operacji.",
       "wnFeat2Title": "Obsługa Wielu Typów Stomii",
@@ -778,7 +786,15 @@ window.WEB_I18N = {
       "supportBtn": "☕ Wesprzyj na Ko-fi →",
       "supportNote": "W 100% dobrowolne wsparcie dla niezależnego twórcy (nie jest to organizacja charytatywna). StomaCare pozostaje darmowe i prywatne dla każdego.",
       "heroKofiTitle": "💜 Cel: aplikacja iOS",
-      "heroKofiDetails": "Szczegóły ↓"
+      "heroKofiDetails": "Szczegóły ↓",
+      "wnFeatDesignTitle": "Nowy design Midnight Glassmorphic i ikony wektorowe",
+      "wnFeatDesignDesc": "Odświeżony, spokojny interfejs ciemny ze szklanymi kartami, spójnymi ikonami wektorowymi we wszystkich 6 zakładkach, przejrzystym ekranem Opieki oraz motywami Jasnym i Sepia.",
+      "wnFeatRulerTitle": "Linijka Stomijna 1:1 i Tryb Odrysowania Płytki",
+      "wnFeatRulerDesc": "Automatycznie skalowana linijka milimetrowa z kalibracją 1:1 kartą bankową, pomiar okrągły i owalny (S × W) oraz pełnoekranowy podświetlany ekran z blokadą dotyku.",
+      "wnFeatPassTitle": "Krajowa Karta Dostępu do Toalety (10 języków)",
+      "wnFeatPassDesc": "Dopasowane do kraju karty stomijne z uprzejmą treścią dla personelu oraz informacjami o oficjalnych kartach (Pol-ilko, STOMAlife, ILCO, Ally's Law, Can't Wait).",
+      "wnFeatDiaryTitle": "Interaktywny Kalendarz Dziennika i 100% tłumaczeń",
+      "wnFeatDiaryDesc": "Filtruj codzienne wpisy o stolcu, skórze i zmianach worka w kalendarzu z podświetlonymi dniami notatek oraz pełnym tłumaczeniem każdego ekranu i okna w 10 językach."
     },
     "de": {
       "metaTitle": "StomaCare: Kostenlose Stoma-App für Kolostoma & Ileostoma",
@@ -786,7 +802,7 @@ window.WEB_I18N = {
       "navDownload": "Geschlossener Test →",
       "whatsNewBtn": "✨ Was gibt's Neues?",
       "whatsNewModalTitle": "✨ Neues in StomaCare",
-      "whatsNewSub": "Aktuelle Verbesserungen in Version 1.0.13",
+      "whatsNewSub": "Neues Midnight-Glassmorphic-Design & Verbesserungen in Version 1.0.14",
       "wnFeat1Title": "Interaktive Gemini KI-Ernährung",
       "wnFeat1Desc": "Fragen Sie zu Mahlzeiten und Gerichten. Genaue Zutatentrennung (sicher vs. riskant) passend zur Genesungsphase.",
       "wnFeat2Title": "Multi-Stoma-Unterstützung",
@@ -1137,7 +1153,15 @@ window.WEB_I18N = {
       "supportBtn": "☕ Auf Ko-fi unterstützen →",
       "supportNote": "100 % freiwillige Unterstützung für ein unabhängiges Solo-Projekt (keine gemeinnützige Organisation). StomaCare bleibt für alle kostenlos und privat.",
       "heroKofiTitle": "💜 Ziel: iOS-App",
-      "heroKofiDetails": "Details ↓"
+      "heroKofiDetails": "Details ↓",
+      "wnFeatDesignTitle": "Midnight Glassmorphic Redesign & Vektor-Icons",
+      "wnFeatDesignDesc": "Ruhige, moderne Dunkelmodus-Optik mit transluzenten Glaskarten, einheitlichen Vektor-Icons in allen 6 Tabs, aufgeräumtem Pflege-Dashboard sowie Hell- & Sepia-Modus.",
+      "wnFeatRulerTitle": "Maßstabsgetreues 1:1 Stoma-Lineal & Platten-Vorlage",
+      "wnFeatRulerDesc": "Automatisch kalibriertes Millimeter-Lineal mit 1:1-Bankkarten-Kalibrierung, Rund- & Oval-Messung (B × H) und Vollbild-Leuchtkasten mit Berührungssperre.",
+      "wnFeatPassTitle": "Länderspezifischer Toiletten-Zugangsausweis",
+      "wnFeatPassDesc": "Authentische medizinische Toilettenkarten in 10 Sprachen mit klarem Text für das Personal und Hinweisen zu offiziellen Ausweisen (ILCO, Euroschlüssel, Ally's Law, Can't Wait).",
+      "wnFeatDiaryTitle": "Interaktiver Tagebuch-Kalender & 10-Sprachen-Feinschliff",
+      "wnFeatDiaryDesc": "Tägliche Einträge zu Haut, Ausscheidung und Beutelwechsel direkt im Kalender mit markierten Tagen filtern — inklusive vollständiger Übersetzung aller Dialoge in 10 Sprachen."
     },
     "fr": {
       "metaTitle": "StomaCare : Application Stomie Gratuite — Colostomie & Iléostomie",
@@ -1145,7 +1169,7 @@ window.WEB_I18N = {
       "navDownload": "Test fermé →",
       "whatsNewBtn": "✨ Nouveautés ?",
       "whatsNewModalTitle": "✨ Nouveautés dans StomaCare",
-      "whatsNewSub": "Dernières améliorations de la version 1.0.13",
+      "whatsNewSub": "Nouveau design Midnight Glassmorphic et améliorations de la version 1.0.14",
       "wnFeat1Title": "Nutrition interactive Gemini IA",
       "wnFeat1Desc": "Interrogez l'IA sur vos plats. Analyse des ingrédients sûrs ou risqués selon le stade postopératoire.",
       "wnFeat2Title": "Support multi-stomies",
@@ -1496,7 +1520,15 @@ window.WEB_I18N = {
       "supportBtn": "☕ Soutenir sur Ko-fi →",
       "supportNote": "Soutien 100 % volontaire à un projet indépendant (non associatif). StomaCare reste gratuit et privé pour tous.",
       "heroKofiTitle": "💜 Objectif : app iOS",
-      "heroKofiDetails": "Détails ↓"
+      "heroKofiDetails": "Détails ↓",
+      "wnFeatDesignTitle": "Refonte Midnight Glassmorphic & icônes vectorielles",
+      "wnFeatDesignDesc": "Nouvelle interface sombre apaisante avec cartes translucides, icônes vectorielles harmonisées sur les 6 onglets, tableau de bord Soins épuré et thèmes Clair & Sépia.",
+      "wnFeatRulerTitle": "Règle Stomie 1:1 réelle & Calque de découpe",
+      "wnFeatRulerDesc": "Règle millimétrée calibrée automatiquement avec vérification 1:1 par carte bancaire, formes Ronde & Ovale (L × H) et table lumineuse plein écran avec verrouillage tactile.",
+      "wnFeatPassTitle": "Carte Urgence Toilettes adaptée à chaque pays",
+      "wnFeatPassDesc": "Cartes médicales régionales dans 10 langues prêtes à montrer au personnel, avec les références officielles (FSF, AFA, ILCO, Ally's Law, Can't Wait).",
+      "wnFeatDiaryTitle": "Calendrier de Journal interactif & finition 10 langues",
+      "wnFeatDiaryDesc": "Filtrez vos notes quotidiennes (peau, selles, changements de poche) sur un calendrier mettant en évidence les jours enregistrés, entièrement traduit dans 10 langues."
     },
     "es": {
       "metaTitle": "StomaCare: App de Ostomía Gratis — Colostomía e Ileostomía",
@@ -1504,7 +1536,7 @@ window.WEB_I18N = {
       "navDownload": "Pruebas cerradas →",
       "whatsNewBtn": "✨ ¿Qué hay de nuevo?",
       "whatsNewModalTitle": "✨ Novedades en StomaCare",
-      "whatsNewSub": "Últimas mejoras en la versión 1.0.13",
+      "whatsNewSub": "Nuevo diseño Midnight Glassmorphic y mejoras en la versión 1.0.14",
       "wnFeat1Title": "Nutrición interactiva con Gemini IA",
       "wnFeat1Desc": "Analice platos y comidas completas. Clasificación de ingredientes según el tiempo de recuperación.",
       "wnFeat2Title": "Compatibilidad con múltiples estomas",
@@ -1855,7 +1887,15 @@ window.WEB_I18N = {
       "supportBtn": "☕ Apoyar en Ko-fi →",
       "supportNote": "Apoyo 100 % voluntario para un proyecto independiente (no es una ONG). StomaCare sigue siendo gratuito y privado para todos.",
       "heroKofiTitle": "💜 Meta: app iOS",
-      "heroKofiDetails": "Detalles ↓"
+      "heroKofiDetails": "Detalles ↓",
+      "wnFeatDesignTitle": "Rediseño Midnight Glassmorphic e iconos vectoriales",
+      "wnFeatDesignDesc": "Nueva estética oscura serena con tarjetas translúcidas, iconos vectoriales unificados en las 6 pestañas, panel de Cuidado simplificado y temas Claro y Sepia.",
+      "wnFeatRulerTitle": "Regla de Estoma 1:1 real y Calco de Base",
+      "wnFeatRulerDesc": "Regla milimétrica autocalibrada con verificación 1:1 mediante tarjeta bancaria, medición Redonda y Ovalada (An × Al) y mesa de luz a pantalla completa con bloqueo táctil.",
+      "wnFeatPassTitle": "Tarjeta de Acceso a Aseos adaptada por país",
+      "wnFeatPassDesc": "Tarjetas médicas regionales en 10 idiomas listas para mostrar al personal, con información oficial de cada país (FAPOE/ACCU, Ally's Law, Can't Wait, ILCO).",
+      "wnFeatDiaryTitle": "Calendario de Diario interactivo y pulido en 10 idiomas",
+      "wnFeatDiaryDesc": "Filtra registros diarios de piel, deposiciones y cambios de bolsa en un calendario con días marcados, además de traducción completa en los 10 idiomas."
     },
     "it": {
       "metaTitle": "StomaCare: App Stomia Gratuita — Colostomia e Ileostomia",
@@ -1863,7 +1903,7 @@ window.WEB_I18N = {
       "navDownload": "Test chiuso →",
       "whatsNewBtn": "✨ Novità ?",
       "whatsNewModalTitle": "✨ Novità in StomaCare",
-      "whatsNewSub": "Ultimi miglioramenti della versione 1.0.13",
+      "whatsNewSub": "Nuovo design Midnight Glassmorphic e novità nella versione 1.0.14",
       "wnFeat1Title": "Nutrizione interattiva Gemini IA",
       "wnFeat1Desc": "Analizza cibi e piatti composti. Dettaglio ingredienti sicuri o rischiosi in base al recupero chirurgico.",
       "wnFeat2Title": "Supporto multi-stomia",
@@ -2214,7 +2254,15 @@ window.WEB_I18N = {
       "supportBtn": "☕ Supporta su Ko-fi →",
       "supportNote": "Supporto 100% volontario per uno sviluppatore indipendente (non è un ente benefico). StomaCare rimane gratuito e privato per tutti.",
       "heroKofiTitle": "💜 Obiettivo: app iOS",
-      "heroKofiDetails": "Dettagli ↓"
+      "heroKofiDetails": "Dettagli ↓",
+      "wnFeatDesignTitle": "Redesign Midnight Glassmorphic e icone vettoriali",
+      "wnFeatDesignDesc": "Nuova estetica scura rilassante con card traslucide, icone vettoriali uniformi su tutte le 6 schede, dashboard Cura più chiara e temi Chiaro e Seppia.",
+      "wnFeatRulerTitle": "Righello Stomia 1:1 reale e Tracciamento Placca",
+      "wnFeatRulerDesc": "Righello millimetrato autocalibrato con calibrazione 1:1 tramite carta bancaria, misura Rotonda e Ovale (L × A) e lightbox a schermo intero con blocco tocco.",
+      "wnFeatPassTitle": "Tesserino Bagni adattato per ogni paese",
+      "wnFeatPassDesc": "Tesserini medici regionali in 10 lingue pronti da mostrare al personale, con riferimenti alle associazioni ufficiali (FAIS, Ally's Law, Can't Wait, ILCO).",
+      "wnFeatDiaryTitle": "Calendario Diario interattivo e rifinitura 10 lingue",
+      "wnFeatDiaryDesc": "Filtra per data note su pelle, evacuazioni e cambi sacca su un calendario con giorni evidenziati, con traduzione completa in tutte le 10 lingue."
     },
     "uk": {
       "metaTitle": "StomaCare: Безкоштовний додаток для стомованих — Колостома та Ілеостома",
@@ -2222,7 +2270,7 @@ window.WEB_I18N = {
       "navDownload": "Закрите тестування →",
       "whatsNewBtn": "✨ Що нового?",
       "whatsNewModalTitle": "✨ Що нового у StomaCare",
-      "whatsNewSub": "Останні оновлення та функції у версії 1.0.13",
+      "whatsNewSub": "Новий дизайн Midnight Glassmorphic та оновлення у версії 1.0.14",
       "wnFeat1Title": "Інтерактивний ШІ-аналіз страв Gemini",
       "wnFeat1Desc": "Запитуйте про будь-яку їжу чи страву. ШІ розкладає інгредієнти на безпечні та ризиковані з урахуванням тижня після операції.",
       "wnFeat2Title": "Підтримка кількох стом одночасно",
@@ -2573,7 +2621,15 @@ window.WEB_I18N = {
       "supportBtn": "☕ Підтримати на Ko-fi →",
       "supportNote": "100% добровільна підтримка незалежного розробника (не благодійний фонд). StomaCare залишається безкоштовним і приватним для всіх.",
       "heroKofiTitle": "💜 Ціль: додаток iOS",
-      "heroKofiDetails": "Детальніше ↓"
+      "heroKofiDetails": "Детальніше ↓",
+      "wnFeatDesignTitle": "Оновлений дизайн Midnight Glassmorphic та векторні іконки",
+      "wnFeatDesignDesc": "Спокійний сучасний темний інтерфейс із напівпрозорими скляними картками, єдиними векторними іконками на всіх 6 вкладках, компактним екраном Догляду та темами Світла й Сепія.",
+      "wnFeatRulerTitle": "Точна лінійка стоми 1:1 та трафарет для пластини",
+      "wnFeatRulerDesc": "Автокалібрована міліметрова лінійка з перевіркою 1:1 банківською карткою, круглий і овальний (Ш × В) режим та повноекранний лайтбокс із блокуванням дотику для обведення пластини.",
+      "wnFeatPassTitle": "Картка доступу до вбиральні з урахуванням країни",
+      "wnFeatPassDesc": "Адаптовані для кожної країни медичні картки 10 мовами з коректним текстом для персоналу та інформацією про офіційні національні картки.",
+      "wnFeatDiaryTitle": "Інтерактивний календар щоденника та 100% локалізація",
+      "wnFeatDiaryDesc": "Переглядайте та фільтруйте записи про шкіру, випорожнення й заміну пластини на інтерактивному календарі з підсвіченими днями, плюс повний переклад усіх вікон 10 мовами."
     },
     "ru": {
       "metaTitle": "StomaCare: Бесплатное приложение для стомированных — Колостома и Илеостома",
@@ -2581,7 +2637,7 @@ window.WEB_I18N = {
       "navDownload": "Закрытый тест →",
       "whatsNewBtn": "✨ Что нового?",
       "whatsNewModalTitle": "✨ Что нового в StomaCare",
-      "whatsNewSub": "Последние улучшения и функции в версии 1.0.13",
+      "whatsNewSub": "Новый дизайн Midnight Glassmorphic и улучшения в версии 1.0.14",
       "wnFeat1Title": "Интерактивный ИИ-анализ блюд Gemini",
       "wnFeat1Desc": "Задавайте вопросы о любых продуктах и блюдах. Разбор ингредиентов на безопасные и рискованные с учетом периода после операции.",
       "wnFeat2Title": "Поддержка нескольких стом одновременно",
@@ -2932,7 +2988,15 @@ window.WEB_I18N = {
       "supportBtn": "☕ Поддержать на Ko-fi →",
       "supportNote": "100% добровольная поддержка независимого разработчика (не благотворительный фонд). StomaCare остаётся бесплатным и приватным для всех.",
       "heroKofiTitle": "💜 Цель: приложение iOS",
-      "heroKofiDetails": "Подробнее ↓"
+      "heroKofiDetails": "Подробнее ↓",
+      "wnFeatDesignTitle": "Редизайн Midnight Glassmorphic и векторные иконки",
+      "wnFeatDesignDesc": "Обновлённый спокойный тёмный интерфейс с полупрозрачными стеклянными карточками, едиными векторными иконками на всех 6 вкладках, компактным экраном Ухода и темами Светлая и Сепия.",
+      "wnFeatRulerTitle": "Точная линейка стомы 1:1 и трафарет пластины",
+      "wnFeatRulerDesc": "Автокалибруемая миллиметровая линейка с калибровкой 1:1 по банковской карте, круглый и овальный (Ш × В) режим и полноэкранный лайтбокс с блокировкой касаний для обводки пластины.",
+      "wnFeatPassTitle": "Карта доступа к санузлу с учётом страны",
+      "wnFeatPassDesc": "Адаптированные для разных стран медицинские карты на 10 языках с понятным текстом для персонала и сведениями об официальных картах (АСТОМ, ILCO, Ally's Law, Can't Wait).",
+      "wnFeatDiaryTitle": "Интерактивный календарь дневника и перевод на 10 языков",
+      "wnFeatDiaryDesc": "Фильтруйте записи о коже, стуле и заменах пластины в интерактивном календаре с отмеченными днями, плюс полный перевод всех окон и подсказок на 10 языков."
     },
     "be": {
       "metaTitle": "StomaCare: Бясплатны дадатак для стаміраваных — Каластома і Ілеастома",
@@ -2940,7 +3004,7 @@ window.WEB_I18N = {
       "navDownload": "Закрыты тэст →",
       "whatsNewBtn": "✨ Што новага?",
       "whatsNewModalTitle": "✨ Што новага ў StomaCare",
-      "whatsNewSub": "Апошнія паляпшэнні ў версіі 1.0.13",
+      "whatsNewSub": "Новы дызайн Midnight Glassmorphic і абнаўленні ў версіі 1.0.14",
       "wnFeat1Title": "Інтэрактыўны ШІ-аналіз страў Gemini",
       "wnFeat1Desc": "Аналіз складнікаў страў на бяспечныя і рызыкоўныя з улікам часу пасля аперацыі.",
       "wnFeat2Title": "Падтрымка некалькіх відаў стом",
@@ -3291,7 +3355,15 @@ window.WEB_I18N = {
       "supportBtn": "☕ Падтрымаць на Ko-fi →",
       "supportNote": "100% добраахвотная падтрымка незалежнага распрацоўшчыка (не дабрачынны фонд). StomaCare застаецца бясплатным і прыватным для ўсіх.",
       "heroKofiTitle": "💜 Мэта: дадатак iOS",
-      "heroKofiDetails": "Падрабязней ↓"
+      "heroKofiDetails": "Падрабязней ↓",
+      "wnFeatDesignTitle": "Рэдызайн Midnight Glassmorphic і вектарныя іконкі",
+      "wnFeatDesignDesc": "Абноўлены спакойны цёмны інтэрфейс са шклянымі карткамі, адзінымі вектарнымі іконкамі на ўсіх 6 укладках, зручным экранам Догляду і тэмамі Светлая і Сепія.",
+      "wnFeatRulerTitle": "Дакладная лінейка стомы 1:1 і трафарэт пласціны",
+      "wnFeatRulerDesc": "Аўтакалібраваная міліметровая лінейка з каліброўкай 1:1 банкаўскай карткай, круглы і авальны (Ш × В) рэжым і поўнаэкранны лайтбокс з блакіроўкай дотыку.",
+      "wnFeatPassTitle": "Картка доступу да прыбіральні з улікам краіны",
+      "wnFeatPassDesc": "Адаптаваныя пад краіну медыцынскія карткі на 10 мовах са зразумелым тэкстам для персаналу і звесткамі пра афіцыйныя нацыянальныя карткі.",
+      "wnFeatDiaryTitle": "Інтэрактыўны каляндар дзённіка і поўны пераклад на 10 моў",
+      "wnFeatDiaryDesc": "Фільтруйце штодзённыя запісы пра скуру, апаражненне і замену пласціны на календары з падсвечанымі днямі, плюс поўная лакалізацыя ўсіх вокнаў на 10 мовах."
     },
     "pt": {
       "metaTitle": "StomaCare: App de Ostomia Grátis — Colostomia e Ileostomia",
@@ -3299,7 +3371,7 @@ window.WEB_I18N = {
       "navDownload": "Testes fechados →",
       "whatsNewBtn": "✨ Novidades ?",
       "whatsNewModalTitle": "✨ Novidades no StomaCare",
-      "whatsNewSub": "Últimas melhorias na versão 1.0.13",
+      "whatsNewSub": "Novo design Midnight Glassmorphic e novidades na versão 1.0.14",
       "wnFeat1Title": "Nutrição interativa com Gemini IA",
       "wnFeat1Desc": "Analise pratos e receitas com detalhe de ingredientes seguros e arriscados para a sua recuperação.",
       "wnFeat2Title": "Suporte a múltiplas estomias",
@@ -3650,7 +3722,15 @@ window.WEB_I18N = {
       "supportBtn": "☕ Apoiar no Ko-fi →",
       "supportNote": "Apoio 100% voluntário a um projeto independente (não é instituição de caridade). O StomaCare continua gratuito e privado para todos.",
       "heroKofiTitle": "💜 Meta: app iOS",
-      "heroKofiDetails": "Detalhes ↓"
+      "heroKofiDetails": "Detalhes ↓",
+      "wnFeatDesignTitle": "Redesign Midnight Glassmorphic e ícones vetoriais",
+      "wnFeatDesignDesc": "Nova estética escura serena com cartões translúcidos, ícones vetoriais unificados nas 6 abas, painel de Cuidados mais limpo e temas Claro e Sépia.",
+      "wnFeatRulerTitle": "Régua de Estoma 1:1 real e Molde de Placa",
+      "wnFeatRulerDesc": "Régua milimetrada autocalibrada com verificação 1:1 por cartão bancário, medição Redonda e Oval (L × A) e mesa de luz em tela cheia com bloqueio de toque.",
+      "wnFeatPassTitle": "Cartão de Acesso a Sanitários adaptado por país",
+      "wnFeatPassDesc": "Cartões médicos regionais em 10 idiomas prontos para mostrar aos funcionários, com referências oficiais (APO, ABRASO, Ally's Law, Can't Wait, ILCO).",
+      "wnFeatDiaryTitle": "Calendário de Diário interativo e polimento em 10 idiomas",
+      "wnFeatDiaryDesc": "Filtre registros diários de pele, evacuações e trocas de bolsa num calendário com dias destacados, além de tradução completa em todos os 10 idiomas."
     }
   }
 };
