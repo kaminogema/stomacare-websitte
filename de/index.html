@@ -2554,7 +2554,7 @@
           <div class="hero-kofi-head">
             <span class="hero-kofi-label" data-i18n="heroKofiTitle">💜 Ziel: iOS-App</span>
             <span class="hero-kofi-nums">
-              <span><strong data-kofi-raised>€0</strong> / <span data-kofi-target>€200</span></span>
+              <span><strong data-kofi-raised>€0</strong> / <span data-kofi-target>€500</span></span>
               <span class="kofi-pct-badge" style="padding:2px 8px; font-size:0.75rem;" data-kofi-percent>0%</span>
             </span>
           </div>
@@ -3128,7 +3128,7 @@
           <div class="kofi-progress-top">
             <div>
               <strong id="kofiRaisedText" data-kofi-raised>€0</strong>
-              <span style="color:var(--text-muted); font-weight:500;"> / <span id="kofiTargetText" data-kofi-target>€200</span></span>
+              <span style="color:var(--text-muted); font-weight:500;"> / <span id="kofiTargetText" data-kofi-target>€500</span></span>
             </div>
             <span id="kofiPercentBadge" class="kofi-pct-badge" data-kofi-percent>0%</span>
           </div>
@@ -3137,7 +3137,7 @@
           </div>
           <div class="kofi-progress-bottom">
             <span><span data-i18n="supportTipsPrefix">Gesammelte Tipps:</span> <strong id="kofiTipsCount" data-kofi-tips>0</strong></span>
-            <span data-i18n="supportGoalMeta">Ziel: 200 € • Apple Developer & iOS-Build</span>
+            <span data-i18n="supportGoalMeta">Ziel: 500 € • Apple Developer & iOS-Build</span>
           </div>
         </div>
 
@@ -3518,7 +3518,7 @@
           const pctText = Number.isInteger(pct) ? `${pct}%` : `${pct.toFixed(1)}%`;
 
           const raisedStr = fmt(Number(data.raised) || 0);
-          const targetStr = fmt(Number(data.target) || 200);
+          const targetStr = fmt(Number(data.target) || 500);
           const tipsStr = String(data.tipsCount || 0);
 
           document.querySelectorAll('[data-kofi-raised]').forEach(el => { el.textContent = raisedStr; });

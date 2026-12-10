@@ -2554,7 +2554,7 @@
           <div class="hero-kofi-head">
             <span class="hero-kofi-label" data-i18n="heroKofiTitle">💜 iOS App Goal</span>
             <span class="hero-kofi-nums">
-              <span><strong data-kofi-raised>€0</strong> / <span data-kofi-target>€200</span></span>
+              <span><strong data-kofi-raised>€0</strong> / <span data-kofi-target>€500</span></span>
               <span class="kofi-pct-badge" style="padding:2px 8px; font-size:0.75rem;" data-kofi-percent>0%</span>
             </span>
           </div>
@@ -3128,7 +3128,7 @@
           <div class="kofi-progress-top">
             <div>
               <strong id="kofiRaisedText" data-kofi-raised>€0</strong>
-              <span style="color:var(--text-muted); font-weight:500;"> / <span id="kofiTargetText" data-kofi-target>€200</span></span>
+              <span style="color:var(--text-muted); font-weight:500;"> / <span id="kofiTargetText" data-kofi-target>€500</span></span>
             </div>
             <span id="kofiPercentBadge" class="kofi-pct-badge" data-kofi-percent>0%</span>
           </div>
@@ -3137,7 +3137,7 @@
           </div>
           <div class="kofi-progress-bottom">
             <span><span data-i18n="supportTipsPrefix">Tips saved:</span> <strong id="kofiTipsCount" data-kofi-tips>0</strong></span>
-            <span data-i18n="supportGoalMeta">Goal: €200 • Apple Developer & iOS build</span>
+            <span data-i18n="supportGoalMeta">Goal: €500 • Apple Developer & iOS build</span>
           </div>
         </div>
 
@@ -3280,7 +3280,6 @@
           <li class="footer-contact-item"><a href="mailto:support@stomacare.app" data-i18n="footerContact">Contact: support@stomacare.app</a></li>
         </ul>
       </div>
-
       <nav class="footer-lang-links" aria-label="Languages" style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px 8px;margin-top:14px;padding-top:14px;border-top:1px solid var(--border-hairline);font-size:0.78rem;"><a href="/" hreflang="en" aria-current="page" style="color:var(--accent-lavender);font-weight:700;text-decoration:none;padding:3px 8px;border-radius:999px;background:rgba(193,194,250,0.12);">English</a> <a href="/pl/" hreflang="pl" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Polski</a> <a href="/de/" hreflang="de" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Deutsch</a> <a href="/fr/" hreflang="fr" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Français</a> <a href="/es/" hreflang="es" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Español</a> <a href="/it/" hreflang="it" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Italiano</a> <a href="/uk/" hreflang="uk" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Українська</a> <a href="/ru/" hreflang="ru" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Русский</a> <a href="/be/" hreflang="be" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Беларуская</a> <a href="/pt/" hreflang="pt" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Português</a></nav>
       <div class="footer-disclaimer-text">
         <p data-i18n="footerDisclaimer">Medical Disclaimer: StomaCare was created to help ease post-surgery patient anxiety and support daily self-management. It is not a certified medical device and does not diagnose, treat, or replace professional medical support or advice from your doctor or stoma care nurse. In case of suspected bowel obstruction, stoma necrosis, persistent bleeding, or severe abdominal pain, seek emergency medical services immediately.</p>
@@ -3519,7 +3518,7 @@
           const pctText = Number.isInteger(pct) ? `${pct}%` : `${pct.toFixed(1)}%`;
 
           const raisedStr = fmt(Number(data.raised) || 0);
-          const targetStr = fmt(Number(data.target) || 200);
+          const targetStr = fmt(Number(data.target) || 500);
           const tipsStr = String(data.tipsCount || 0);
 
           document.querySelectorAll('[data-kofi-raised]').forEach(el => { el.textContent = raisedStr; });
