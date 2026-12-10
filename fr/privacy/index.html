@@ -47,21 +47,48 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Privacy Policy & Medical Data Safety — StomaCare",
-    "description": "StomaCare Privacy Policy, Data Safety disclosure for Google Play, and Medical Disclaimer. 100% on-device medical data isolation.",
-    "url": "https://stomacare.app/privacy",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "StomaCare",
-      "url": "https://stomacare.app/"
-    }
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Politique de Confidentialité et Sécurité des Données — StomaCare",
+        "description": "StomaCare a été élaboré selon une architecture zero-knowledge. Nous ne demandons AUCUN compte utilisateur, adresse e-mail ou mot de passe. 100% de vos données de santé résident sur votre appareil physique.",
+        "url": "https://stomacare.app/fr/privacy/",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "StomaCare",
+          "url": "https://stomacare.app/"
+        },
+        "inLanguage": "fr",
+        "dateModified": "2026-12-10"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://stomacare.app/fr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Confidentialité",
+            "item": "https://stomacare.app/fr/privacy/"
+          }
+        ]
+      }
+    ]
   }
   </script>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  </noscript>
 
   <!-- Privacy-friendly analytics by Plausible -->
   <script async src="https://plausible.io/js/pa-0kMrFeB0vyAMLHruNVQ3i.js"></script>
@@ -726,7 +753,7 @@
           <li class="footer-contact-item"><a href="mailto:support@stomacare.app" data-i18n="footerContact">Contact : support@stomacare.app</a></li>
         </ul>
       </div>
-
+      <nav class="footer-lang-links" aria-label="Languages" style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px 8px;margin-top:14px;padding-top:14px;border-top:1px solid var(--border-hairline);font-size:0.78rem;"><a href="/fr/privacy/" hreflang="en" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">English</a> <a href="/pl/privacy/" hreflang="pl" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Polski</a> <a href="/de/privacy/" hreflang="de" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Deutsch</a> <a href="/fr/privacy/" hreflang="fr" aria-current="page" style="color:var(--accent-lavender);font-weight:700;text-decoration:none;padding:3px 8px;border-radius:999px;background:rgba(193,194,250,0.12);">Français</a> <a href="/es/privacy/" hreflang="es" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Español</a> <a href="/it/privacy/" hreflang="it" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Italiano</a> <a href="/uk/privacy/" hreflang="uk" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Українська</a> <a href="/ru/privacy/" hreflang="ru" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Русский</a> <a href="/be/privacy/" hreflang="be" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Беларуская</a> <a href="/pt/privacy/" hreflang="pt" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Português</a></nav>
       <div class="footer-disclaimer-text">
         <p data-i18n="footerDisclaimer">Avertissement médical : StomaCare a été créée pour accompagner les patients face à l'anxiété après l'opération et faciliter la gestion quotidienne. Elle ne remplace en aucun cas un soutien médical professionnel, une consultation médicale ou l'avis d'un stomathérapeute.</p>
         <p style="margin-top: 8px; font-size: 0.78rem; opacity: 0.9;" data-i18n="footerNonAffiliation">StomaCare est une application mobile et un site web indépendants. L'application n'est en aucun cas affiliée, sponsorisée ou approuvée par Coloplast A/S, ConvaTec, Hollister Inc. ou B. Braun.</p>
@@ -735,9 +762,9 @@
     </div>
   </footer>
 
-  <script src="/assets/web_i18n.js"></script>
+  <script defer src="/assets/web_i18n.js?v=1.0.15"></script>
   <script>
-    (function() {
+    document.addEventListener('DOMContentLoaded', function() {
       const i18n = window.WEB_I18N;
       if (!i18n) return;
 
@@ -770,9 +797,11 @@
 
       const pathLangMatch = window.location.pathname.match(/^\/(pl|de|fr|es|it|uk|ru|be|pt)(?:\/|$)/);
       const urlLang = pathLangMatch ? pathLangMatch[1] : null;
-      const savedLang = localStorage.getItem('stoma_web_lang');
-      const browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
-      let activeLang = urlLang || document.documentElement.getAttribute('data-page-lang') || savedLang || (i18n.translations[browserLang] ? browserLang : 'en');
+      const pageLangAttr = document.documentElement.getAttribute('data-page-lang');
+      const isFileProto = window.location.protocol === 'file:';
+      const savedLang = isFileProto ? localStorage.getItem('stoma_web_lang') : null;
+      let activeLang = urlLang || pageLangAttr || savedLang || 'en';
+      if (!i18n.translations[activeLang]) activeLang = 'en';
 
       function switchLanguage(langCode) {
         if (!i18n.translations[langCode]) langCode = 'en';
@@ -791,16 +820,25 @@
       function buildLangMenus() {
         langDropdown.innerHTML = '';
         mobileLangGrid.innerHTML = '';
-
         i18n.languages.forEach(l => {
-          const opt = document.createElement('button');
+          const href = l.code === 'en' ? '/privacy/' : '/' + l.code + '/privacy/';
+          const opt = document.createElement('a');
+          opt.href = href;
+          opt.hreflang = l.code;
           opt.className = 'lang-item-btn' + (l.code === activeLang ? ' active' : '');
+          opt.style.textDecoration = 'none';
           opt.innerHTML = getFlagHtml(l.code) + '<span style="font-weight:500;">' + l.native + '</span>';
-          opt.onclick = () => switchLanguage(l.code);
+          opt.onclick = (e) => {
+            if (isFileProto) { e.preventDefault(); switchLanguage(l.code); }
+            else { localStorage.setItem('stoma_web_lang', l.code); }
+          };
           langDropdown.appendChild(opt);
 
-          const mOpt = document.createElement('button');
+          const mOpt = document.createElement('a');
+          mOpt.href = href;
+          mOpt.hreflang = l.code;
           mOpt.className = 'lang-item-btn' + (l.code === activeLang ? ' active' : '');
+          mOpt.style.textDecoration = 'none';
           mOpt.style.border = '1px solid var(--border-hairline)';
           mOpt.style.display = 'flex';
           mOpt.style.alignItems = 'center';
@@ -808,9 +846,9 @@
           mOpt.style.padding = '8px 10px';
           mOpt.style.borderRadius = '10px';
           mOpt.innerHTML = getFlagHtml(l.code) + '<span style="font-weight:500; font-size:0.86rem;">' + l.native + '</span>';
-          mOpt.onclick = () => {
-            switchLanguage(l.code);
-            closeMobileMenu();
+          mOpt.onclick = (e) => {
+            if (isFileProto) { e.preventDefault(); switchLanguage(l.code); closeMobileMenu(); }
+            else { localStorage.setItem('stoma_web_lang', l.code); }
           };
           mobileLangGrid.appendChild(mOpt);
         });
@@ -876,9 +914,14 @@
         mobileMenuBtn.textContent = '☰';
       };
 
+      const initialLangMeta = i18n.languages.find(l => l.code === activeLang) || i18n.languages[0];
+      currentLangFlag.innerHTML = getFlagHtml(activeLang);
+      currentLangLabel.textContent = initialLangMeta.code.toUpperCase();
       buildLangMenus();
-      setLanguage(activeLang);
-    })();
+      if (isFileProto && activeLang !== (pageLangAttr || 'en')) {
+        setLanguage(activeLang);
+      }
+    });
   </script>
 </body>
 </html>

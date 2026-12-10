@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
@@ -127,7 +127,8 @@
           "@type": "MedicalAudience",
           "audienceType": "Ostomy Patients and Caregivers"
         },
-        "inLanguage": "en"
+        "inLanguage": "en",
+        "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -195,6 +196,14 @@
               "@type": "Answer",
               "text": "StomaCare is a free, 100% private Android ostomy tracker built specifically for colostomy, ileostomy, and urostomy patients. Unlike general health apps, it combines a millimeter stoma measuring ruler, blockage-risk diet AI, accessible toilet finder, bag change & skin diary, and a 10-language Ally's Law / Can't Wait restroom access card with zero ads and zero cloud tracking."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get free ostomy product samples (bags & baseplates)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Major ostomy manufacturers—including Coloplast, ConvaTec, Hollister, Dansac, and B. Braun—provide free stoma sample kits upon request so you can test different wafers, convex baseplates, and pouches. StomaCare itself is a 100% free companion app (not a supplier) where you can measure your exact stoma size in mm and log which sample products give you the longest leak-free wear time."
+            }
           }
         ]
       },
@@ -219,7 +228,9 @@
           "height": 512,
           "caption": "StomaCare Logo"
         },
-        "sameAs": []
+        "sameAs": [
+          "https://ko-fi.com/stomacareapp"
+        ]
       }
     ]
   }
@@ -3233,6 +3244,17 @@
             <p data-i18n="faqA8">StomaCare is a free, 100% private Android ostomy tracker built specifically for colostomy, ileostomy, and urostomy patients. Unlike general health apps, it combines a millimeter stoma measuring ruler, blockage-risk diet AI, accessible toilet finder, bag change & skin diary, and a 10-language Ally's Law / Can't Wait restroom access card with zero ads and zero cloud tracking.</p>
           </div>
         </div>
+
+        <!-- Q9 -->
+        <div class="faq-item">
+          <button class="faq-question-btn" onclick="toggleFaq(this)">
+            <span data-i18n="faqQ9">Can I get free ostomy product samples (bags & baseplates)?</span>
+            <span class="faq-icon-toggle">+</span>
+          </button>
+          <div class="faq-answer-panel" style="display: none;">
+            <p data-i18n="faqA9">Yes. Major ostomy manufacturers—including Coloplast, ConvaTec, Hollister, Dansac, and B. Braun—provide free stoma sample kits upon request so you can test different wafers, convex baseplates, and pouches. StomaCare itself is a 100% free companion app (not a supplier) where you can measure your exact stoma size in mm and log which sample products give you the longest leak-free wear time.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -3259,6 +3281,7 @@
         </ul>
       </div>
 
+      <nav class="footer-lang-links" aria-label="Languages" style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px 8px;margin-top:14px;padding-top:14px;border-top:1px solid var(--border-hairline);font-size:0.78rem;"><a href="/" hreflang="en" aria-current="page" style="color:var(--accent-lavender);font-weight:700;text-decoration:none;padding:3px 8px;border-radius:999px;background:rgba(193,194,250,0.12);">English</a> <a href="/pl/" hreflang="pl" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Polski</a> <a href="/de/" hreflang="de" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Deutsch</a> <a href="/fr/" hreflang="fr" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Français</a> <a href="/es/" hreflang="es" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Español</a> <a href="/it/" hreflang="it" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Italiano</a> <a href="/uk/" hreflang="uk" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Українська</a> <a href="/ru/" hreflang="ru" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Русский</a> <a href="/be/" hreflang="be" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Беларуская</a> <a href="/pt/" hreflang="pt" style="color:var(--text-muted);text-decoration:none;padding:3px 8px;border-radius:999px;">Português</a></nav>
       <div class="footer-disclaimer-text">
         <p data-i18n="footerDisclaimer">Medical Disclaimer: StomaCare was created to help ease post-surgery patient anxiety and support daily self-management. It is not a certified medical device and does not diagnose, treat, or replace professional medical support or advice from your doctor or stoma care nurse. In case of suspected bowel obstruction, stoma necrosis, persistent bleeding, or severe abdominal pain, seek emergency medical services immediately.</p>
         <p style="margin-top: 8px; font-size: 0.78rem; opacity: 0.9;" data-i18n="footerNonAffiliation">StomaCare is an independent mobile application and website. It is not affiliated with, sponsored by, or endorsed by Coloplast A/S, ConvaTec, Hollister Inc., or B. Braun.</p>
@@ -3334,9 +3357,9 @@
   </div>
 
   <!-- Web i18n & Client Logic Engine -->
-  <script src="/assets/web_i18n.js?v=1.0.14"></script>
+  <script defer src="/assets/web_i18n.js?v=1.0.15"></script>
   <script>
-    (function() {
+    document.addEventListener('DOMContentLoaded', function() {
       const i18n = window.WEB_I18N;
       if (!i18n) return;
 
@@ -3370,12 +3393,13 @@
       const pathLangMatch = window.location.pathname.match(/^\/(pl|de|fr|es|it|uk|ru|be|pt)(?:\/|$)/);
       const urlLang = pathLangMatch ? pathLangMatch[1] : null;
       const pageLangAttr = document.documentElement.getAttribute('data-page-lang');
-      const savedLang = localStorage.getItem('stoma_web_lang');
-      const browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
-      let activeLang = urlLang || pageLangAttr || savedLang || (i18n.translations[browserLang] ? browserLang : 'en');
+      const isFileProto = window.location.protocol === 'file:';
+      const savedLang = isFileProto ? localStorage.getItem('stoma_web_lang') : null;
+      let activeLang = urlLang || pageLangAttr || savedLang || 'en';
+      if (!i18n.translations[activeLang]) activeLang = 'en';
 
       function getLocalizedHomeUrl(code) {
-        if (window.location.protocol === 'file:') return null;
+        if (isFileProto) return null;
         return (code === 'en' ? '/' : '/' + code + '/') + (window.location.hash || '');
       }
 
@@ -3397,16 +3421,26 @@
         mobileLangGrid.innerHTML = '';
 
         i18n.languages.forEach(l => {
-          // Desktop Dropdown item
-          const opt = document.createElement('button');
+          const href = l.code === 'en' ? '/' : '/' + l.code + '/';
+          // Desktop Dropdown item (crawlable link)
+          const opt = document.createElement('a');
+          opt.href = href;
+          opt.hreflang = l.code;
           opt.className = 'lang-item-btn' + (l.code === activeLang ? ' active' : '');
+          opt.style.textDecoration = 'none';
           opt.innerHTML = getFlagHtml(l.code) + '<span style="font-weight:500;">' + l.native + '</span>';
-          opt.onclick = () => switchLanguage(l.code);
+          opt.onclick = (e) => {
+            if (isFileProto) { e.preventDefault(); switchLanguage(l.code); }
+            else { localStorage.setItem('stoma_web_lang', l.code); }
+          };
           langDropdown.appendChild(opt);
 
-          // Mobile Drawer Grid button
-          const mOpt = document.createElement('button');
+          // Mobile Drawer Grid link
+          const mOpt = document.createElement('a');
+          mOpt.href = href;
+          mOpt.hreflang = l.code;
           mOpt.className = 'lang-item-btn' + (l.code === activeLang ? ' active' : '');
+          mOpt.style.textDecoration = 'none';
           mOpt.style.border = '1px solid var(--border-hairline)';
           mOpt.style.display = 'flex';
           mOpt.style.alignItems = 'center';
@@ -3414,9 +3448,9 @@
           mOpt.style.padding = '8px 10px';
           mOpt.style.borderRadius = '10px';
           mOpt.innerHTML = getFlagHtml(l.code) + '<span style="font-weight:500; font-size:0.86rem;">' + l.native + '</span>';
-          mOpt.onclick = () => {
-            switchLanguage(l.code);
-            closeMobileMenu();
+          mOpt.onclick = (e) => {
+            if (isFileProto) { e.preventDefault(); switchLanguage(l.code); closeMobileMenu(); }
+            else { localStorage.setItem('stoma_web_lang', l.code); }
           };
           mobileLangGrid.appendChild(mOpt);
         });
@@ -4522,9 +4556,15 @@
         if (e.key === 'Escape') closeWhatsNewModal();
       });
 
+      const initialLangMeta = i18n.languages.find(l => l.code === activeLang) || i18n.languages[0];
+      currentLangFlag.innerHTML = getFlagHtml(activeLang);
+      currentLangLabel.textContent = initialLangMeta.code.toUpperCase();
+      langToggleBtn.setAttribute('aria-label', initialLangMeta.code.toUpperCase() + ' - Select Language');
       buildLangMenus();
-      setLanguage(activeLang);
-    })();
+      if (isFileProto && activeLang !== (pageLangAttr || 'en')) {
+        setLanguage(activeLang);
+      }
+    });
   </script>
 </body>
 </html>

@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /export_icons.html
+Disallow: /StomaCare.apk
 
 Sitemap: https://stomacare.app/sitemap.xml
